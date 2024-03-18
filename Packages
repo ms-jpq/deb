@@ -1,0 +1,1939 @@
+Package: AdGuardHome
+Architecture: amd64
+Version: 0.107.80
+Maintainer: AdGuardHome
+Filename: AdGuardHome_amd64_0.107.80.deb
+Size: 8938444
+MD5sum: 1c530c6d31192fc0ee7042d6e8b62c0c
+SHA1: 166b1d1e5376cfb808831a1f61f389812956e221
+SHA256: 2b9c320f31530580a85fc5c7d2276a3593827ad6f7f3aefc302b20e0b62dd0b2
+SHA512: 7249fa26045e666176a830ab2c22241df6d4a6094ac9dd4039d23eca46df29e5ea7a15aafea68812f314aadadc8c0e6567acd38d98fdbdc51651b44e28b2c41c
+Description: AdGuardHome-amd64-0.107.80
+
+Package: AdGuardHome
+Architecture: arm64
+Version: 0.107.80
+Maintainer: AdGuardHome
+Filename: AdGuardHome_arm64_0.107.80.deb
+Size: 7962384
+MD5sum: c6f08e1eaf2e8436c270bddf27fe4c1b
+SHA1: 36959d991a15c880203783fe60e2c234b8bdda4e
+SHA256: 43de826a687e3e70f78f49b1b532e990c6cf9f5f510eec5371006cd68dfee771
+SHA512: c6ccd5b6e74528543a19e2a3bf419849621ce0334732d03528ad833ed5242df5c456d1a517e70b175925a3f2a311fe4f92e6ef9456e8ec17492c8b8f62821e64
+Description: AdGuardHome-arm64-0.107.80
+
+Package: asdf
+Architecture: amd64
+Version: 0.20.2
+Maintainer: asdf
+Filename: asdf_amd64_0.20.2.deb
+Size: 1551722
+MD5sum: d611387b8969f902c75baeae2446ae8f
+SHA1: 900cf941769aa6c74b08ceb3bd5a18222a0626bf
+SHA256: 429c21b7750fe2699fd6ededc41276ab76e86155791289ff2aa5c7ac60bce215
+SHA512: 9328ef61b732830c62836bcc1ef41a9650d2de8586a546cffb9fb49672a062ee9dc21342ca99dda7da29c80e9d2a8a583ebbd384c108c0536f6926d817fb2cc5
+Description: asdf-amd64-0.20.2
+
+Package: asdf
+Architecture: arm64
+Version: 0.20.2
+Maintainer: asdf
+Filename: asdf_arm64_0.20.2.deb
+Size: 1378424
+MD5sum: 637442344aa475a883a8a12a94124a63
+SHA1: 9e8b893a63b173688e23062027e39c46235b8376
+SHA256: 79ddc9de54654a07152548a90e83c91db85447e684b91d1b74dde147889c16a8
+SHA512: c3f3778bb247888780e85b21587034ec614f24786813ee0907aaf209de1568aae963a3ae64ef762894ec9e0919d1327f96c0bc99e6475a71d8dec2440a97f115
+Description: asdf-arm64-0.20.2
+
+Package: bottom
+Architecture: amd64
+Version: 0.15.0-1
+Priority: optional
+Section: utility
+Maintainer: Clement Tsang <cjhtsang@uwaterloo.ca>
+Installed-Size: 5057
+Depends: libc6 (>= 2.34)
+Conflicts: btm
+Filename: btm_amd64_0.15.0.deb
+Size: 1516754
+MD5sum: 4a20d8a41b42caad446724240dbca2f0
+SHA1: c9d725ee9842976cfaa6d4783dad6d3399185902
+SHA256: 7fad33ae16eddee3a87bc6f020f467875df5108e1e06495b3a54d3a39d21e0d6
+SHA512: 6db5427adad9796b1df373d5dc8ed5e047e281ba59f7f53e48950c84d54ac83b8adc71e57516567fdc8d74a878c0ab5e5b69fe56397f9d2af9042c75e198aa00
+Homepage: https://bottom.pages.dev/stable
+Description: A customizable cross-platform graphical process/system monitor for the
+ terminal. Supports Linux, macOS, and Windows.
+ .
+ By default, bottom will look for a config file in ~/.config/bottom/bottom.toml.
+ A config file can be specified using `-C`. If a config file does not exist at
+ the specified or default location, a default one will be created for the user
+ there.
+
+Package: bottom
+Architecture: arm64
+Version: 0.15.0-1
+Priority: optional
+Section: utility
+Maintainer: Clement Tsang <cjhtsang@uwaterloo.ca>
+Installed-Size: 4389
+Depends: libc6 (>= 2.34)
+Conflicts: btm
+Filename: btm_arm64_0.15.0.deb
+Size: 1296292
+MD5sum: 8c65bd7b5b0411501d8ea6003dd1c7a4
+SHA1: 16117dbdf1149f3baccc51ff5f55b15986a4658e
+SHA256: 8b76bbd2da8397e7864d1953a53023096c94ba672ccfe152e383bf5b46275cb0
+SHA512: abb486326c2057ef13afba0a8b5b776b776866010bf25b1f9da2edbaf4b45a79010e272106f556e7eabd7461ed932c05fd7ba72234900bfa159121ca8b640f5d
+Homepage: https://bottom.pages.dev/stable
+Description: A customizable cross-platform graphical process/system monitor for the
+ terminal. Supports Linux, macOS, and Windows.
+ .
+ By default, bottom will look for a config file in ~/.config/bottom/bottom.toml.
+ A config file can be specified using `-C`. If a config file does not exist at
+ the specified or default location, a default one will be created for the user
+ there.
+
+Package: codex-app-server
+Architecture: amd64
+Version: 0.167.2
+Maintainer: codex-app-server
+Filename: codex-app-server_amd64_0.167.2.deb
+Size: 66027772
+MD5sum: acbc0eaca734a542f1b6f7c7bc2e34ca
+SHA1: b80ce13b76070d3624ee51f77cb4ba5d04a1cdde
+SHA256: d59938877b4945ba82c70dfbcb78f2365f7413f3a435e8310ed26d955feef24c
+SHA512: 5690b9aeca0114c8b03774c3fba3ccec4cf56ed27494b5cae71e8f0a2a7d39b66eb55104451b986ec607aa2e9a767646bf2e1f617796e26bff7a47ee59aa86c3
+Description: codex-app-server-amd64-0.167.2
+
+Package: codex-app-server
+Architecture: arm64
+Version: 0.167.2
+Maintainer: codex-app-server
+Filename: codex-app-server_arm64_0.167.2.deb
+Size: 62237722
+MD5sum: f1ef037046bf102d2508223a872ca7a3
+SHA1: 6f53a61eab0eb26cd12d9597f4e0f9e57bca4856
+SHA256: b69d21c398633224a2bfe8f8fbcde909998ac186543258662fd84bbad7247eb2
+SHA512: ff18768e7c1e41e42e9284b05c731f1d5a262ac1c5969052f6fcd0601d549b2fb10ce1ed86ed76b2ea4ff8ebcffbc283805688ee742bc5ca0562b1e353bfd1b5
+Description: codex-app-server-arm64-0.167.2
+
+Package: codex-code-mode-host
+Architecture: amd64
+Version: 0.167.2
+Maintainer: codex-code-mode-host
+Filename: codex-code-mode-host_amd64_0.167.2.deb
+Size: 21708768
+MD5sum: c7ff35e603db8ec804c7c838b6f5228c
+SHA1: 3617966de9d66c56413c7482a05bd6eb63cd1e81
+SHA256: 9a7285dffdc4becd23efee17137a488b612e5887b24a352e4908b8d11a83f547
+SHA512: 77105717b3e265e975a1be8f7dd8067713a6c88643e821c4e9b6a641623e3d3e42b598f8f47e6590df628c6d10a6284cc50517849050c10fc48d0cef6a45ceb2
+Description: codex-code-mode-host-amd64-0.167.2
+
+Package: codex-code-mode-host
+Architecture: arm64
+Version: 0.167.2
+Maintainer: codex-code-mode-host
+Filename: codex-code-mode-host_arm64_0.167.2.deb
+Size: 20711610
+MD5sum: de1e0ec2af1002eef0feb73eb6020dfd
+SHA1: 59bd4bf6ca5ab638149e64def680e4391256eb40
+SHA256: badb12b8f0f03e36e1ce0860a7a3192c3a4937f3db6e16486784a465f93b9dac
+SHA512: 1cc6fd4e373c38d6f5fa941a19521749ee0f247a31805e760f9f0d7bcbeca97ed0af3958d40c260de77c6f209c51a3e9f5026f37d7fe14c548631b3033fcb29e
+Description: codex-code-mode-host-arm64-0.167.2
+
+Package: codex-responses-api-proxy
+Architecture: amd64
+Version: 0.167.2
+Maintainer: codex-responses-api-proxy
+Filename: codex-responses-api-proxy_amd64_0.167.2.deb
+Size: 4685460
+MD5sum: 801a40ecab993b7101690ebdf0a93867
+SHA1: b418ff195ef6a7ab5acafcf449a09279819261ac
+SHA256: 415acdf42293104e30b167f05c8bb4e1114107e1c7c20560c3fb5c79d62d72b2
+SHA512: dbc82d6475e850ead62a9ff55738b92643e4febffb360a05cbda44caa219947610f8a78aa472136f42d0ca69a78036c36cc7577a0eb5b01343fa0e50b558fe5d
+Description: codex-responses-api-proxy-amd64-0.167.2
+
+Package: codex-responses-api-proxy
+Architecture: arm64
+Version: 0.167.2
+Maintainer: codex-responses-api-proxy
+Filename: codex-responses-api-proxy_arm64_0.167.2.deb
+Size: 4969744
+MD5sum: fa77460d143063ad73dc4d74bba95513
+SHA1: 5c4d6c5e4caa1cb43256558edefb26de45871cf5
+SHA256: 9a76f54445f8fa9f3d24f447f2d69ab7e2b72cb2201dd68acad14558736a8945
+SHA512: e238547c076d3ed899420ae529f216831be5f05dc401b4110c4f538c09f61363a5854f614b26bba08392f18fa3ba6313d5ea517d2b04ababdfae8edba81b0be9
+Description: codex-responses-api-proxy-arm64-0.167.2
+
+Package: codex
+Architecture: amd64
+Version: 0.167.2
+Maintainer: codex
+Filename: codex_amd64_0.167.2.deb
+Size: 87523022
+MD5sum: 52611db2009d073befad429a20593ce5
+SHA1: de1cb30d907bc26dc248c3b2bc44d459a5338134
+SHA256: 562d6993bfdcc8725c7f4b2298964e674fdb85e3fa6409f73435eaa87f7e526d
+SHA512: d2b7d7d7c04452d7c12f9d90dc508e7272ddc3aabf4f71ed79d3ffd6d040385dd8f6daea2c11f54cc5ab769a4894ee1692ba618216d0ce1543c2ad48aebbe70f
+Description: codex-amd64-0.167.2
+
+Package: codex
+Architecture: arm64
+Version: 0.167.2
+Maintainer: codex
+Filename: codex_arm64_0.167.2.deb
+Size: 82714224
+MD5sum: 59fc545f9b9a4e2c87382f3e41c3bdac
+SHA1: fe6266411286ad0457d015c5d008672f15dd0e19
+SHA256: b009fb79d375e61deff14d6909d78e8284ec6bc10f0e18db3968b92fea046e52
+SHA512: 03d439c6c373694add9e67d67b49a9ba534a6a3556752fa407f12b105041089e0a007cd620f992e0c13aa6a8ecd45f45ea6b8c4e8e35bcff049b2595d54f70cf
+Description: codex-arm64-0.167.2
+
+Package: diffnav
+Architecture: amd64
+Version: 0.13.1
+Maintainer: diffnav
+Filename: diffnav_amd64_0.13.1.deb
+Size: 4230066
+MD5sum: 42173850d1625aa5eed97b66a33044b3
+SHA1: e10dc1af4d5f16a7f967199d3bc8abe916bf985c
+SHA256: a7c5c04b6e01946631d88839bd441ce3b075e6b5ceeceabb1fc11bcbb5bd07f6
+SHA512: b9994b31a5febeef4bfdfdf31929ac9792225ae1f050a920cce7fd1e97837104918a18ae6b64809a84455cad5ad5ef13932305645b8632db328ff959e3379fd0
+Description: diffnav-amd64-0.13.1
+
+Package: diffnav
+Architecture: arm64
+Version: 0.13.1
+Maintainer: diffnav
+Filename: diffnav_arm64_0.13.1.deb
+Size: 3768332
+MD5sum: e4a2214d28707b278da2aab01645fd2e
+SHA1: d58704d9b103e9f88bf296394732dbacdc48553e
+SHA256: 8e8101973d2f3d1aee7e2f48118c86c154c697923767d0fb7e9a8248ef2066f4
+SHA512: a5adab60bf645bdec45110d7ea8b4a8237195686a2c83f534f9df3e867c3ffcb0a7881400514a607ce5d58fc52347195d9484307a7546646694aa3e5498a4fa9
+Description: diffnav-arm64-0.13.1
+
+Package: difft
+Architecture: amd64
+Version: 0.72.0
+Maintainer: difft
+Filename: difft_amd64_0.72.0.deb
+Size: 7035862
+MD5sum: 83fd82cb03a6ce7c238bc31187f4835b
+SHA1: 80cda03f3fedac81f651137c8f011142870491cd
+SHA256: 111925db2353899e62625113deee689c076af8492bf8d62b7251aee240d391ac
+SHA512: 86eb6d30c6a5dfa0574d1ba7fd2269e64a9fac6396aa7acf14f0cccb0009eab6efe1e981dc40f36d41c32732cffa7d52c78600c347df20d2e17075476da659b2
+Description: difft-amd64-0.72.0
+
+Package: difft
+Architecture: arm64
+Version: 0.72.0
+Maintainer: difft
+Filename: difft_arm64_0.72.0.deb
+Size: 6805946
+MD5sum: 0c4c725f909c68e4aa5bde88a5f5d10f
+SHA1: 24580a3542d566c8fdf0d0c0bba9694ab6493ca4
+SHA256: 410377f7d8a47bf9841c4117c92d48679796011095a7455f7ee72441c9921c74
+SHA512: 1656db8d447905790d951ac801af145e34a19974280b726d8a6740b009e3e68507390fcad8ab646f278e926c7c796266d0bd3661b30e2bf75de069c9a89ac98e
+Description: difft-arm64-0.72.0
+
+Package: dust
+Architecture: amd64
+Version: 1.2.7
+Maintainer: dust
+Filename: dust_amd64_1.2.7.deb
+Size: 985012
+MD5sum: 9ca02ae1c6c90bd99fbd92ec02f72550
+SHA1: 5ea14d40f9895e833b121ef271fbffc48d1681dd
+SHA256: 07a3d4e023904fce8f0107185044f3ce03aa34fa0f69850436ad09f035b4de21
+SHA512: c58305fce8905876d27373a3d42a8336f9d07a9d41c0a396e079e2207d8df56179386f8445ba1c77e7f24f9e284e80a72ea94bd9a9556ef14c7343efa463c30d
+Description: dust-amd64-1.2.7
+
+Package: dust
+Architecture: arm64
+Version: 1.2.7
+Maintainer: dust
+Filename: dust_arm64_1.2.7.deb
+Size: 897958
+MD5sum: 20d22ee79b1d5106244694a9f7ce9b32
+SHA1: e69a474dd0128e36bee084448ec0cdbf13922dde
+SHA256: 857012e4144c2db4283b964b1509a782cfc24c173827fbe86b8088f1c0bd0402
+SHA512: a06aef9e09888fb1c7a352ba0bb7dd0f3e70392990b919dc5bf3b1fdb22c1db3f836b1c9cf496639496b4d9c5cffa36f071a45fdfbee3830fdb99c65c07447f7
+Description: dust-arm64-1.2.7
+
+Package: eza
+Architecture: amd64
+Version: 0.23.5
+Maintainer: eza
+Filename: eza_amd64_0.23.5.deb
+Size: 1067352
+MD5sum: 2dbd3181b1ded661bd3c1e6e422c9c5b
+SHA1: e5fc96e22887b47b01b356e92694eb188cc8e3f1
+SHA256: ef36ac8bc5e7c7c583c3f834ee2965ba875dd6240baabdfb33c78f215945f5c7
+SHA512: 4f710a90f8663c3e08603f3254b2960568c2ab8f840d3d2c9fbe4cae6e6c3c11884ad52ab2ad38135cb3f16a1c79b47a09853f96785c4e0ef124b57e3f47c232
+Description: eza-amd64-0.23.5
+
+Package: eza
+Architecture: arm64
+Version: 0.23.5
+Maintainer: eza
+Filename: eza_arm64_0.23.5.deb
+Size: 978316
+MD5sum: eb5b33af62a5abb6341886d698476e44
+SHA1: 51fbf2bd01d8925363431d3edce35b30395fa98b
+SHA256: c79c7469fc6e6eae33bdfa0c917ba808647083b15f380dc1fdba8f45b31f118b
+SHA512: 1d34c11a3a593858e73437925ce2479b03bd08e1e088ccea486c9570f2e3d618a4e5d9f22ad502c534fc988a77a7c299b2240ff611295623e22e1b168e72d450
+Description: eza-arm64-0.23.5
+
+Package: fzf
+Architecture: amd64
+Version: 0.75.0
+Maintainer: fzf
+Filename: fzf_amd64_0.75.0.deb
+Size: 1929534
+MD5sum: 11c9766e7fcc48d7c0ca0c614afc57e7
+SHA1: d2326303bf070584c593a9bea4305f8769d48682
+SHA256: 752689b26ffa4fbcfbb70d9328638a8773104e51e2e31d3ec6204ce20378457f
+SHA512: 83de51e5c61b9ee192f3dd6e56d79a478147163813fbf1edc2a9487d23f9d865b1734e928732713bda3fdd7a8015165b6fd4d0d0bf8e81e0d9679eb38d3e8544
+Description: fzf-amd64-0.75.0
+
+Package: fzf
+Architecture: arm64
+Version: 0.75.0
+Maintainer: fzf
+Filename: fzf_arm64_0.75.0.deb
+Size: 1725098
+MD5sum: 348af69dd451a3b66353d785a254b91f
+SHA1: 65028968a852f8fd7bfa3a660f13f6e295f8d550
+SHA256: e422e691d3e846d6183d47bf7a3ab71145a9f7e07b2ff3b800bc6bfbe12df192
+SHA512: 990b7842f523b9df9ad15b465d2c7903307a5b9d6513466d18c8c2723bc23d41c90ca22e69252fef522f8f7ec200d3f136bdec0c21d64cd78b9b777c5d348d87
+Description: fzf-arm64-0.75.0
+
+Package: gh
+Architecture: amd64
+Version: 2.103.3
+Priority: optional
+Maintainer: GitHub
+Installed-Size: 40533
+Depends: git
+Filename: gh_amd64_2.103.3.deb
+Size: 15105466
+MD5sum: 57180f75bc87425738d517482d51c8a3
+SHA1: 453ffd6135996b44bef1aaab2d298c8c214579db
+SHA256: 80617200b2b300d7f7c40b5a214eeb578d40dbbc4fb180e4d24b0fc7a7d4336b
+SHA512: 055c7524f0cf7858ad7eb915aa3aa171b9aa5ec50e1c715b29b71464d6eabf0f6f62316099adf49308adc7a2d16aa468f4ff614f6ca4901a13a126a3bdb7f3ba
+Homepage: https://github.com/cli/cli
+Description: GitHub’s official command line tool.
+License: MIT
+
+Package: gh
+Architecture: arm64
+Version: 2.103.3
+Priority: optional
+Maintainer: GitHub
+Installed-Size: 37673
+Depends: git
+Filename: gh_arm64_2.103.3.deb
+Size: 13725160
+MD5sum: f31d69636f5d1f769d76bd7a6699b1e4
+SHA1: 5b450b21e0824112abc2bfffaa4c0721be3ddcfd
+SHA256: c5634d8a1b4b312e9dc8b0bd2dfc6042d48092e0a9dfb13eca992b484c666beb
+SHA512: 2a89afaff7d23e8bf0d69151b65627030035f6d84edf7b467b38e6856a1a7f07dca997cbe7adb5a71352fbe64b7c069066e6f508bb196f589d7ec9ac3e318ce0
+Homepage: https://github.com/cli/cli
+Description: GitHub’s official command line tool.
+License: MIT
+
+Package: git-delta
+Architecture: amd64
+Version: 0.20.1
+Priority: optional
+Section: utils
+Maintainer: Dan Davison <dandavison7@gmail.com>
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), zlib1g (>= 1:1.1.4)
+Conflicts: delta-musl
+Filename: git-delta_amd64_0.20.1.deb
+Size: 2633868
+MD5sum: 82cf213d07d1838ee57a4b7f5f873399
+SHA1: f4ef9696514513f6e0bca4f12c5227f6034169cd
+SHA256: 2142cd19d95494144d9a60ddcaa0801a07bcf6cba462a0c94e3fda3346c7cbea
+SHA512: f13712a6bb3bf44ff007244310fbcfff4c662efec53457aa9fe97575bc9f7794bd773c3488da9fa16eff3d5c9cfb565c61ba81f586709038030f517c5a78e949
+Description: Syntax highlighter for git
+ Delta provides language syntax-highlighting, within-line insertion/deletion
+ detection, and restructured diff output for git on the command line.
+
+Package: git-delta
+Architecture: arm64
+Version: 0.20.1
+Priority: optional
+Section: utils
+Maintainer: Dan Davison <dandavison7@gmail.com>
+Depends:
+Conflicts: delta-musl
+Filename: git-delta_arm64_0.20.1.deb
+Size: 2391076
+MD5sum: 6e0110e49a9eb9cc4a51f5ddb0229b1b
+SHA1: b511c8f0d36a4712731f9d99443bbd553fd04718
+SHA256: 620d4d958f947df75be09cc2a99a64ea18d971f55ae592132520b884db3d1c9e
+SHA512: 3b881709bee67b719e64a2db17b04c954e44997580f8ecc7fc2fae2fa2490ccde0fd1110d7b4fc7307af4746c209f4481d1fde362f3a567389a531d84b68321a
+Description: Syntax highlighter for git
+ Delta provides language syntax-highlighting, within-line insertion/deletion
+ detection, and restructured diff output for git on the command line.
+
+Package: gitui
+Architecture: amd64
+Version: 0.28.1
+Maintainer: gitui
+Filename: gitui_amd64_0.28.1.deb
+Size: 5795348
+MD5sum: b454982e65031bf4e4081d41afc6b37e
+SHA1: 3ac7d6d5b4b777a6bb89ca2ab6d537f62ef39043
+SHA256: b0de81151fc29a63658aacc93e0209b8dfdc16b0d5ea099255cd24e8bec8a41e
+SHA512: 49252f49ef02d5659348e7ed491bb1a3e3f79a7958fae90a3391f5ef2d7d6d68a8951e9931b415ddb044ba23d7d3fc76f6eb6c25078b775d868fa46663551380
+Description: gitui-amd64-0.28.1
+
+Package: gitui
+Architecture: arm64
+Version: 0.28.1
+Maintainer: gitui
+Filename: gitui_arm64_0.28.1.deb
+Size: 6164570
+MD5sum: 342c6af77271d954e6d4a649714df180
+SHA1: 7a146c429fd592486ff831492556c91e1c30c06d
+SHA256: 8c0c0480d723085024cf20a1fac793ec058de1f8faf2034a4f6ea0d12981d986
+SHA512: b6b61c481b0c0fa263045e443b940aae4bc524a6bb359a31975a0db91cea5f45cf1d9b509052529af15cf4f51e4df01d2101ee4321fc5f11262f52071c2cbe96
+Description: gitui-arm64-0.28.1
+
+Package: goreleaser
+Architecture: amd64
+Version: 2.20.1
+Priority: optional
+Section: utils
+Maintainer: Carlos Alexandro Becker <carlos@becker.software>
+Installed-Size: 86292
+Depends: git
+Suggests: golang, rustup, zig, deno, bun
+Filename: goreleaser_amd64_2.20.1.deb
+Size: 27725686
+MD5sum: d74d678213a7dedc98d45498df78d044
+SHA1: 16aff6bd55cbb7da455f56bc73a323cecd4d35eb
+SHA256: 9d0e00f1354a6562e92fb49e11f2f99f14636b7ecd25d96766c13e974edc7cce
+SHA512: 2ff093d35d1c72d4a3bad1f3b113d4f925d6795b749786fd3771f60d0b4c41df7ec96f95ff96b03290c7e8e1269df916e806609963e3ff7dfbef98e36220dee9
+Homepage: https://goreleaser.com
+Description: Release engineering, simplified.
+ GoReleaser allows you to release easily build, package, publish, and
+ announce to several places.
+
+Package: goreleaser
+Architecture: arm64
+Version: 2.20.1
+Priority: optional
+Section: utils
+Maintainer: Carlos Alexandro Becker <carlos@becker.software>
+Installed-Size: 79332
+Depends: git
+Suggests: golang, rustup, zig, deno, bun
+Filename: goreleaser_arm64_2.20.1.deb
+Size: 24928578
+MD5sum: a45a1972531b1ec4ad6e5e2cac5c43a3
+SHA1: 644c0adc0f1ddfab02bdfdf9fc967e6e4dcc7c47
+SHA256: ac51b3f03d8ffa8f589fac64c5595a13fc39b1307b2097aff7f56935f3075235
+SHA512: 8135fa5a5ac9932277b86a8f3e8e9a6480271329a4aa8807be4071067cf9fc648f092b7595efbe4feb41be1e1453da4ec52132dbdd2d5c3e29236cf97a45b5dc
+Homepage: https://goreleaser.com
+Description: Release engineering, simplified.
+ GoReleaser allows you to release easily build, package, publish, and
+ announce to several places.
+
+Package: helix
+Architecture: amd64
+Version: 25.7.1-1
+Priority: optional
+Maintainer: Blaž Hrastnik <blaz@mxxn.io>
+Installed-Size: 209125
+Depends: libc6 (>= 2.14), libc6 (>= 2.2.5), libc6 (>= 2.3), libc6 (>= 2.3.4), libc6 (>= 2.34), libc6 (>= 2.4), libstdc++6 (>= 5), libstdc++6 (>= 5.2)
+Filename: helix_amd64_25.07.1.deb
+Size: 16948024
+MD5sum: d6738051aed3d4aaa91927916c249576
+SHA1: f021da58a010248ced53fe4454bc0f91c6bd8453
+SHA256: 1de256e51286a3f3518e2026b4d92d8f4aa9ea0a50ebb82f40c98eb625c0f74d
+SHA512: b94414528aba3035b29039ef0697f7ba93832f73527a13d0db4505dc7f42b79df7673ebe8f8d94c8d93ea51044711815dec41c788f1ab86b872369bdee13ed3b
+Homepage: https://helix-editor.com
+Description: A post-modern text editor.
+
+Package: hister
+Architecture: amd64
+Version: 0.22.0
+Maintainer: hister
+Filename: hister_amd64_0.22.0.deb
+Size: 79436384
+MD5sum: 16322dd051c63fe5af2d2118f6595681
+SHA1: d56670747038f6948c71e6d664c1f2388773826b
+SHA256: feb1d075c098277ba77d02803cf3998289b72eed0582137882e34fd97b7d53af
+SHA512: 4f7a728e80520e108d975dbd2e45746f3f09cfb766376415e46b2ead670edc2cf6bfdda4a08763f96f1035b75c47d1b9467774d8832a53bace7a8b2ff4ba8392
+Description: hister-amd64-0.22.0
+
+Package: hister
+Architecture: arm64
+Version: 0.22.0
+Maintainer: hister
+Filename: hister_arm64_0.22.0.deb
+Size: 77877784
+MD5sum: 553cf1d4d65600a2d9429d03d328979b
+SHA1: 50a7f05ec24d940d4dcc9a10c11a772363b501c3
+SHA256: 160341e3697ae95755717670d29909b53bd875c2af8515ca7875921d109e3dec
+SHA512: 502ebff2bd2160c20f16c0eff1610d76a56147a991fe260eeeb54dc9279cd62d06834e28d609891672ee6cf74a91658d8a061de2ef211411c3e070e0f10f936f
+Description: hister-arm64-0.22.0
+
+Package: htmlq
+Architecture: amd64
+Version: 0.4.0
+Maintainer: htmlq
+Filename: htmlq_amd64_0.4.0.deb
+Size: 1467394
+MD5sum: c13bb514f442f51256b2b5af74ed06cc
+SHA1: abfee9f3ce7997524f8a1918e77b6a1cfb8536d5
+SHA256: d16c2459ef11cbcc14aced0bbeb85a926afc9da1c639cbbfc6aa7667ce0d8ce3
+SHA512: a672e9d9f5b2ced48f2ab0999c3613311fade23a304516016880652e40d93dd8e1e0accf56580e6c3ac1cb1e9e1ed56148d02eee5664da9474d62ee537b6c463
+Description: htmlq-amd64-0.4.0
+
+Package: httm
+Architecture: amd64
+Version: 0.51.1-1
+Priority: optional
+Section: utility
+Maintainer: kimono koans <https://github.com/kimono-koans/>
+Installed-Size: 8868
+Depends: libc6
+Recommends: bash, coreutils, grep, tree, strace, awk, util-linux
+Filename: httm_amd64_0.51.1.deb
+Size: 5509168
+MD5sum: afc58d8c009ce0b5deddc124f82074cc
+SHA1: 6f3636ffdf0c039391a7388925fcb14b1c5478a9
+SHA256: 357c8621668f13849f08d1cb03814559f7aa533a121b0ea38c5fedeae7a7980d
+SHA512: a644c0b26c066de6041be37030b7fd6217d32e577748e20d82d42b8e32290784714454a8ba929f22f6d1f3f096830b5217fd7827715e2fbd6f151614dbc810d4
+Homepage: https://github.com/kimono-koans/httm/blob/master/README.md
+Description: A CLI tool for viewing snapshot file versions on ZFS and btrfs datasets
+ Prints the size, date and corresponding locations of available unique versions
+ of files residing on snapshots.  May also be used interactively to select and
+ restore from such versions, and even to snapshot datasets which contain certain
+ files.
+
+Package: jaeger
+Architecture: amd64
+Version: 2.23.0
+Maintainer: jaeger
+Filename: jaeger_amd64_2.23.0.deb
+Size: 46280378
+MD5sum: 4ad97146e83e938f9e0f45cdcba0eb86
+SHA1: 7631c1d04d7031834aa9ad5ac99d0c428a0e37e4
+SHA256: 888aab817675e777b9f90168a5a791a66319e52e07f2a04b9c4a0728f207c513
+SHA512: 21edf21e9be6eb49bae3a5ae9ff8b60e7f102e9de13498213159103981ddb5660ee0f213ece0a418941786f469cc770a0e557433b6f7fad2771e9ca6a7ddfa57
+Description: jaeger-amd64-2.23.0
+
+Package: jaeger
+Architecture: arm64
+Version: 2.23.0
+Maintainer: jaeger
+Filename: jaeger_arm64_2.23.0.deb
+Size: 42325216
+MD5sum: 7cf6b0ecbda9fc20cba71ba53e27baba
+SHA1: af9e4dc619d63a43e86a16c6921256a7b7c78d6c
+SHA256: 82abd4457edc7c6858436e29ca14b7385bc06e8965978770dcc585c446824429
+SHA512: 744ee9c934a5030000980552f1028690fff580a1d058119766581a6cbc80c75f02c6c3e6a3b66814f0840a969c1c539c858a0155335900f907f461ca71e6309f
+Description: jaeger-arm64-2.23.0
+
+Package: jless
+Architecture: amd64
+Version: 0.9.0
+Maintainer: jless
+Filename: jless_amd64_0.9.0.deb
+Size: 909818
+MD5sum: fb83f63d1020d9d5a6a56414a3ad2b29
+SHA1: 2748228619b234eeab44927b2a6e7c34a28bcd6a
+SHA256: 6b616cd978c2c0379bf4123be858f43330f92e01bfa4fd1c8ce3b2870c70ce04
+SHA512: c5c9c5862ddf3427a5796c4c832a0e134d6e57aa8b5b6d5bc59f76fd01277960e9669e3d3bbad041a6c6d9535d140661e51478b9e471f9663e6ed58102f0ea57
+Description: jless-amd64-0.9.0
+
+Package: jnv
+Architecture: amd64
+Version: 0.7.1
+Maintainer: jnv
+Filename: jnv_amd64_0.7.1.deb
+Size: 1583060
+MD5sum: 4268003dc8ecb6a46885dd42ce76e204
+SHA1: 526f286afb095e75cb2e2c96ecdb2681845207fb
+SHA256: 0834eeaf7fa9e6172baeda5e458198fc0e71f0db5efa9e62ecdc6d95ec35ca6e
+SHA512: ef693a9276dbdb5c2506d2074f36103443c598bf8862875684d1df80f6c673629da317f170b9304bacf9b171e3914e1685a837b7dd2d41e8476eb11bb1cd09de
+Description: jnv-amd64-0.7.1
+
+Package: k3s
+Architecture: amd64
+Version: 1.37.2+k3s1
+Maintainer: k3s
+Filename: k3s_amd64_1.37.2+k3s1.deb
+Size: 75545632
+MD5sum: b30cc63ad285614e3d1a248633ba03de
+SHA1: 4d3a8678a280208589825ffe132b8a7db6d5b0be
+SHA256: 09a9d3a74dd0d75fd896095dc873c0b7b9ab2d252ab69119d1fbf3ded6751328
+SHA512: 39a4dc4c7b00e37e92b6697e2da9f136eec524a50b2228abd2562412f2ca561c270eb5188cb1b0cfe657c94e146ed1bd18e2d7a5cb10af799519e7e3cd1b5bbf
+Description: k3s-amd64-1.37.2+k3s1
+
+Package: k3s
+Architecture: arm64
+Version: 1.37.2+k3s1
+Maintainer: k3s
+Filename: k3s_arm64_1.37.2+k3s1.deb
+Size: 68113996
+MD5sum: 052d904b42a861c42316a2692f665423
+SHA1: a5c85ad1bd5751906a8260a26334e4bed6a3a129
+SHA256: 1c9ffafe217c637bd1b9099c5c4cf296c8601d70305fefe4d2caaa1152cfe8c2
+SHA512: 05564f535d3dfe1f5139752c5e588040ea44164a90ecd5aa2115c800abbee807752fe47b31403b4191038846848b14fecacb1b1963b7bc7b1c87cd401f500e40
+Description: k3s-arm64-1.37.2+k3s1
+
+Package: k9s
+Architecture: amd64
+Version: 0.51.0
+Priority: optional
+Section: utils
+Maintainer: Fernand Galiana
+Installed-Size: 128978
+Filename: k9s_amd64_0.51.0.deb
+Size: 41539824
+MD5sum: 379f9e99b4b42fcfb231c6f3d6f40a9b
+SHA1: 8330b2fc188a53e1e485d34fc433719928bb1da3
+SHA256: 8884aa07d5dad08d98919cee09e4295d43e4cb11c531f8d72e08cc953e7c22b5
+SHA512: 9d8e272c38f681986e620c03267854aba1e826c33fb143226234cea430131bb5e8c19689e1701779c19b68a9a36019de440191f36567480659331e9ab2fd4686
+Homepage: https://k9scli.io
+Description: Kubernetes CLI To Manage Your Clusters In Style!
+License: Apache-2.0
+
+Package: k9s
+Architecture: arm64
+Version: 0.51.0
+Priority: optional
+Section: utils
+Maintainer: Fernand Galiana
+Installed-Size: 120202
+Filename: k9s_arm64_0.51.0.deb
+Size: 37562156
+MD5sum: b374db9f8df756e382db73b1f14d4f00
+SHA1: 3470949353f1affdc4e6c7175f55b515858c92c9
+SHA256: 19956a94ca7488bb128e59d6fb0cbcf9cabc4bda1750d1d46f99d5d64d85ef86
+SHA512: c19d667edb588a53987d307a2b44ffab43314ca873a4addce9e880c1dff0ed2a8673deb7aa31d62152dc474f87ba2dac76c9d293b18048f1ff0d01f5c668f47b
+Homepage: https://k9scli.io
+Description: Kubernetes CLI To Manage Your Clusters In Style!
+License: Apache-2.0
+
+Package: katana
+Architecture: amd64
+Version: 1.8.0
+Maintainer: katana
+Filename: katana_amd64_1.8.0.deb
+Size: 28183164
+MD5sum: b96b050aa21eb0648eb395f495097130
+SHA1: ed9db7dce1d54e620b7b074dab450037286757ea
+SHA256: d8dbd88018fa0d3fab9ac853a624675f37dba1d8d105f32fec1cc0dbfe51c91f
+SHA512: e410b9d6412f78fb549ff83a852b7098e42fe074f73cdce4e08ef3644963c57bab9b1e2a49511d05e2c098b7682bc08877405ff1ce5e3c0c5c7828ffa55b0423
+Description: katana-amd64-1.8.0
+
+Package: katana
+Architecture: arm64
+Version: 1.8.0
+Maintainer: katana
+Filename: katana_arm64_1.8.0.deb
+Size: 26912318
+MD5sum: 1770eb15c9658c35ec464292e800f6b4
+SHA1: 7376837fbe23edf3036fa74a0dd49b8ab78a6765
+SHA256: 7f66e21d8951c621b881af129930f64c3f5308f7d67e9e43ff51f23e31996e68
+SHA512: e05b84c3b5eea0a98553b43553ffcf60be06e3ffdd252fcc81cb2c2038b3354dc03c955c2ce12910868a90f81f189abc469e444977eb1fc778bfc034da2debae
+Description: katana-arm64-1.8.0
+
+Package: kubectl
+Architecture: amd64
+Version: 1.36.6
+Maintainer: kubectl
+Filename: kubectl_amd64_1.36.6.deb
+Size: 12926866
+MD5sum: d3c741cd77c29524322b3f12b02566eb
+SHA1: 086a8208531855542505343e115cd90a8058dacf
+SHA256: c21960072d2d594291c82f4ec48aeb84adca2efc8fe62d25b41be2815988dcd3
+SHA512: 8fc93a3e2049b4e5d2866397eb42f6ee267ef125fadbf2f74c85349d2300e463f4b1f5f8bfa0377f6a9db5238e785d517f9fce4435e797e3477239183cb22fb1
+Description: kubectl-amd64-1.36.6
+
+Package: kubectl
+Architecture: arm64
+Version: 1.36.6
+Maintainer: kubectl
+Filename: kubectl_arm64_1.36.6.deb
+Size: 11395784
+MD5sum: fca8ee7541b2824691398f2667ccef78
+SHA1: 1db1682efba58860c1652c1f41464ea34012ffcc
+SHA256: 91c8212cc2f1a594c1b5f27b712b105ab215718d208f7473a02b76d1ae2d9877
+SHA512: ea6bee6a365695061beccf239984056f86b5f8afe255fe4a031eb897eac9d5af788ffc92e7f4ac99e092a659908b20edb6fca5275049d6ced314691b426aff6c
+Description: kubectl-arm64-1.36.6
+
+Package: lazygit
+Architecture: amd64
+Version: 0.66.3
+Maintainer: lazygit
+Filename: lazygit_amd64_0.66.3.deb
+Size: 5872028
+MD5sum: c2dbf94296b30cea58ac451f47c78b1f
+SHA1: 466d3e928a2b3babef87a26e6e0679ad1fc72e4e
+SHA256: b5a21840894ff5f27a82830e37bbccf173f6b21399e29a2c75ec795ca170f960
+SHA512: 4509bb21982973afc03df6a7e5a892fad06041e051c59fdf42139c4f7337ceeb69a75967931cb6e9079761ff5c458c8caccbaf61fa5f3a4146282e63c3bff8e1
+Description: lazygit-amd64-0.66.3
+
+Package: lazygit
+Architecture: arm64
+Version: 0.66.3
+Maintainer: lazygit
+Filename: lazygit_arm64_0.66.3.deb
+Size: 5238502
+MD5sum: 177032fdca7b76f5aa9b21823bd6cc63
+SHA1: 860d68716f57d7362b49dc842408155c34d5025f
+SHA256: ff8fec6e888332fa31abf324eeec07589597226211bca286fc51f2db294b9389
+SHA512: 3e35ef55865c2975b33f274e75489a002bee6e5fa5d96aadb6cd9c807e2c65fb40c83ca325f76f6e5d0354d015f8fad8e7305d2fd936c6f38501e8820ac20fab
+Description: lazygit-arm64-0.66.3
+
+Package: lf
+Architecture: amd64
+Version: 42
+Maintainer: lf
+Filename: lf_amd64_42.deb
+Size: 1975494
+MD5sum: 57e99c216c0b62db83e8e935838f6424
+SHA1: ee4ffe501fe56024100f1a8584ea0b2540dff126
+SHA256: fdb16e930ff66a1fce37693c6224e57ac6c84b6236bdda61a56d27e4097aaff0
+SHA512: 0a5b37aef94dc8a3ee50837f567bfc9281424e966286e2dc633bd9e4a87bbd52a28840d959396417e439644b8dc61a7407f51e86333dd39b5f80f88197054a1f
+Description: lf-amd64-42
+
+Package: lf
+Architecture: arm64
+Version: 42
+Maintainer: lf
+Filename: lf_arm64_42.deb
+Size: 1766066
+MD5sum: 74a517f53b740afac6b9626886526416
+SHA1: 2f00e16111d37e87db76e030cf74e23a27c4b1a8
+SHA256: 0b386251ad7d671e83f661c1cc6d5d2d621d0a61baa49f4f73e8de018534ad6f
+SHA512: 2bd132af6845a9dcd13d5de3ebce579272ad55fe03b8642c80271285ef448787775297b09e6fbe919a071ed12263bd9184320e7f35d209517eeff06d33acee61
+Description: lf-arm64-42
+
+Package: neovim
+Architecture: amd64
+Version: 0.12.6
+Maintainer: neovim
+Filename: nvim_amd64_0.12.6.deb
+Size: 9075572
+MD5sum: 6ba84bf7a476bc74b4ba2bf563c2ac33
+SHA1: 94e21991a29541b1e5685029c4dae5c5f57e3908
+SHA256: 1a4ef44834dac84f098351899725175631bd3ca0a449034f0bc48a13e44e1b38
+SHA512: 45e030a4bd8a557ae1aab9177f2a2f08f9b893152fb1bb9368632296d81621466a48451018357284e09bde3f523dd3155444a1ef5748b9798ace3fcef5b5d491
+Description: neovim-amd64-0.12.6
+
+Package: neovim
+Architecture: arm64
+Version: 0.12.6
+Maintainer: neovim
+Filename: nvim_arm64_0.12.6.deb
+Size: 8981810
+MD5sum: adb3f025ce2720f7cf0b70ac05fb8349
+SHA1: 0347085f405e9755aa5d27c716667923738bcb86
+SHA256: 8e44b2c6341cf14109992574bc6e95ef37e6b76b9552bec5b42c24992488abeb
+SHA512: dc5060384b9f61e92848db56a558283d4c0700f3db14a4911e901f5d987beac53edbd58acabeb3506a23c20ec4bbe5f8eec00730bfbd05cddacd89d8e3e6a39f
+Description: neovim-arm64-0.12.6
+
+Package: oh-my-posh
+Architecture: amd64
+Version: 32.0.0
+Maintainer: oh-my-posh
+Filename: oh-my-posh_amd64_32.0.0.deb
+Size: 4713242
+MD5sum: e11d795a481d465f74971b4c43be7e44
+SHA1: 3eb4d37c76ea738643ca8d01ff1ad22e3ade14d2
+SHA256: ee22a2c09f5d1bcb59fe4474506f2a2517b70db9560c4368e981246c505f4907
+SHA512: e3602d4738b4c3c775b1a6606ec50370f4f1f772d0d3d387f41921d8c7c8c4ed6c887cf01ca707b5bbd26e71409ba57c86c4e30bb542c7eba1a4ed2cfc2c239b
+Description: oh-my-posh-amd64-32.0.0
+
+Package: oh-my-posh
+Architecture: arm64
+Version: 32.0.0
+Maintainer: oh-my-posh
+Filename: oh-my-posh_arm64_32.0.0.deb
+Size: 4171306
+MD5sum: 69ff509f44732d84ee201f2cbd162fda
+SHA1: 72fdacc864a76473d23d2a66c8d8dbd2aa4d308d
+SHA256: 8913f471e36d420c56c820218c95944deb7c18b364da51e6fc91bd775056c68b
+SHA512: 697384a6561bb46e432466f9548a1d013d771ab9895c0cdcb70c4b86766a11c6f5e47162675a487f8dcded8e3dcca0fab2a94120f00e3ef2cc11b2fb6ba462c5
+Description: oh-my-posh-arm64-32.0.0
+
+Package: otelcol-contrib
+Architecture: arm64
+Version: 0.165.0
+Priority: optional
+Maintainer: The OpenTelemetry Collector maintainers <cncf-opentelemetry-maintainers@lists.cncf.io>
+Installed-Size: 371138
+Filename: otelcol-contrib_arm64_0.165.0.deb
+Size: 103668432
+MD5sum: 6f472a770a03a4292f9ce5ff75b925bd
+SHA1: 97e105a747370b33fb8d1d8db2c3eacd2c398619
+SHA256: 18130e15a32e008d473ec0e029c1d9278bbd94534e7856adca3dde1fec9194d2
+SHA512: de17c40a93eb9f2f8fa2627eef4e6532dd313b3f7cdb3c6c2e27685230e824657a331aabf3170ccfb3195aaa22bd21aeeaa598f9c322f448e9f94d5a6d059d03
+Description: OpenTelemetry Collector - otelcol-contrib
+
+Package: packages-microsoft-prod
+Architecture: all
+Version: 1.2-ubuntu24.04
+Priority: optional
+Section: admin
+Maintainer: Linux Repo Admins <aztuxrepo@microsoft.com>
+Depends: ca-certificates
+Filename: packages-microsoft-prod_all_1.2-ubuntu24.04.deb
+Size: 4468
+MD5sum: 387c5e531564afddd446531206ff06b1
+SHA1: 7432dea9e60583dbe53b363b051c64fc1f355058
+SHA256: 881261edcdaf43c2cbcf3a42ab0484a5371ec0049670353780d0b7a29dc4283f
+SHA512: 3dffc9b8e3c55007f1c3dd3f3af08ae6d0e19cd484019ff0e2fe1aae6da87731cc19c16a73f5e41aac051be7e4ad3cbd11c63f89e63f1bba83f64600621c29e4
+Description: Apt configuration for packages.microsoft.com
+ This package contains the apt repo configuration
+ for packages.microsoft.com and the public GPG key.
+
+Package: pastel
+Architecture: amd64
+Version: 0.12.0
+Priority: optional
+Section: utils
+Maintainer: David Peter <mail@david-peter.de>
+Provides: pastel
+Conflicts: pastel-musl
+Filename: pastel_amd64_0.12.0.deb
+Size: 501378
+MD5sum: 3d30985cb0659ce742177b038037ae9b
+SHA1: 28aabeda0fa3e82ff98ab0bf0c83ec514ac25ce6
+SHA256: f6de815066a32a8b1fdfefcd42a66d270adeffdec8721ba5bb324e4d92b2dc04
+SHA512: 08a209123a9fb5f84f5edbce07cc67be53ec9fbe1399dbac5791ee43e9c55ff24e6ab2c3a54669d73bbe0e43dd5600cb03a36286882a10cd6e15563c983e75e3
+Homepage: https://github.com/sharkdp/pastel
+Description: command-line tool to generate, analyze, convert and manipulate colors
+
+Package: pastel
+Architecture: arm64
+Version: 0.12.0
+Priority: optional
+Section: utils
+Maintainer: David Peter <mail@david-peter.de>
+Provides: pastel
+Conflicts: pastel-musl
+Filename: pastel_arm64_0.12.0.deb
+Size: 457584
+MD5sum: ce76928d544dd430f138627eb04866ae
+SHA1: 000bec045a46f91d8108764869c8b6fc1beb563a
+SHA256: ba56244e2a8651d3d678144ae5ba3e733a0e7bbcfcd90e7413a8ddbbf79384ee
+SHA512: ac69a8a19cee81065ea8d00e05ccf1a2a1d59c2ad7d0711af362f37614b6ea54c043d5b172b80b75dba8e92430bd07922cc45c54041b905ff07a2725ddfd3e03
+Homepage: https://github.com/sharkdp/pastel
+Description: command-line tool to generate, analyze, convert and manipulate colors
+
+Package: presenterm
+Architecture: amd64
+Version: 0.16.1
+Maintainer: presenterm
+Filename: presenterm_amd64_0.16.1.deb
+Size: 3168614
+MD5sum: 4d4069f185f6dc6bb3f107e96beb364d
+SHA1: 2da254ce8ecb0d33263ac052c5d7a3be6723e56b
+SHA256: e48718c538fa4b948246510cf934f6a77ec559cdf5a8aae4eaed476e3524e364
+SHA512: 67ec955094d59a486f0559f0f29e0a50222723bd41683b4305bd32ecf72510b385d886840821b01f46e355ad83670a4325a3e5333795fc9b2022d56cb2ae0f97
+Description: presenterm-amd64-0.16.1
+
+Package: presenterm
+Architecture: arm64
+Version: 0.16.1
+Maintainer: presenterm
+Filename: presenterm_arm64_0.16.1.deb
+Size: 3067076
+MD5sum: adbbfb1201e1ae1f72f709f12072dbbc
+SHA1: b4942f05a35279f202167037e637c642a3b310a3
+SHA256: 99647cdf71ab74377e6ff80672a20e70042c6eac8d2d2147d861de5fd17cb508
+SHA512: a5e76aef66992d9a8ae33985c38f8f2f24a780704c439670b6fa71e08a929af04ad10d6408ccdf88805b460d224d2af5ebf43ec2ffef1a5764272b9f692efc24
+Description: presenterm-arm64-0.16.1
+
+Package: py-certbot
+Architecture: all
+Version: 5.10.0
+Maintainer: py-certbot
+Filename: py_certbot_all.deb
+Size: 6907738
+MD5sum: 6bb07d0205559ad636c0e865670f7056
+SHA1: 55b53382532fda3ad608647fd4753cde95099d86
+SHA256: a7616aef4e4bf5e5af94b00597e0d9830df83946c8f320e1e439e86bdf672641
+SHA512: 4e810031a0c7b26fa804e0149e0e2615068ae24c9dcbf6b4e0bffe100e1a242198efe62515b4e640f52894cc12309562b4d8692b960ece3abbacb78298e3baa5
+Description: py-certbot-all-5.10.0
+
+Package: py-elasticsearch
+Architecture: all
+Version: 8.19.3
+Maintainer: py-elasticsearch
+Filename: py_elasticsearch_all.deb
+Size: 1601102
+MD5sum: a7c30b5a50b533d428234c1398785c97
+SHA1: ea79f2a8d0ea345671b9595f263c0061f47fdad3
+SHA256: 64ae7f500ea3b88cc0cc9e86455dbdb34b94eac1f3d10d238e1121302ddeeee7
+SHA512: f0cd39dfca1bd11cc537ab45dbac49665ed04773886299e977f5fc2d5b8716ee399f22df79faed33c436367f949c937405c1355dce450fad3db73649d6453d93
+Description: py-elasticsearch-all-8.19.3
+
+Package: py-gay
+Architecture: all
+Version: 1.3.4
+Maintainer: py-gay
+Filename: py_gay_all.deb
+Size: 6594
+MD5sum: 0864b2010cfa34208e487c54da092946
+SHA1: 0d61c5bb2ab4ec8b7d3102efbe116a440bcb59a5
+SHA256: 363ac776892116f54217c68be0c1fed7d972c4dafbf16132762a9098da87f615
+SHA512: c386d440db9815a86d21694dcdf8a5de61472defd8b6d862531b0104ea1fd6cf04c30cc4c653847b211235f70beab66dfad8bb0727fdbf9ae5af755bbe8f6aa2
+Description: py-gay-all-1.3.4
+
+Package: py-gixy
+Architecture: all
+Version: 0.1.21
+Maintainer: py-gixy
+Filename: py_gixy_all.deb
+Size: 625842
+MD5sum: 6c629930a3afd66e9d7432e37ea578b3
+SHA1: e16c108a0b20c40f8e2cd05ec0083f191df66ade
+SHA256: 70dff193ff18d4e74f0152264a9d714c3416ebeed2cc2d27dd492f45a835de38
+SHA512: 71d32e6df7bd48c43ffaec72fb098df7cd4331aa983936b91590e01a7cc57e4b12546982e0abcbb74cc1e946ad30d22afa375713a956ffbad2977a65a49f49f1
+Description: py-gixy-all-0.1.21
+
+Package: py-you-get
+Architecture: all
+Version: 0.4.1743
+Maintainer: py-you-get
+Filename: py_you-get_all.deb
+Size: 3739464
+MD5sum: 67617b7d0fdc5b1083f1d35c062779d7
+SHA1: 92167814cde29d7883324d86c87c32c5857b8c97
+SHA256: eba1da5e1d7082132c7f84508940f53ad3fb000f99c284f3cadaac4d65420bb1
+SHA512: b8fe048f4ac32bfbd00457ad351abbf0360abc2fd8822afdabbf74eb0377ab060dd4427e2b586bb723df8b2b8e726b5b1b0b8c1f52d48c99d106b1469994acc8
+Description: py-you-get-all-0.4.1743
+
+Package: rclone
+Architecture: amd64
+Version: 1.76.0
+Maintainer: rclone
+Filename: rclone_amd64_1.76.0.deb
+Size: 23379482
+MD5sum: 883d112be99559732f649674383f5206
+SHA1: 9f9b2e536e267be96bcee2873a3b5981afc4d92b
+SHA256: 8e70cadb16e703db90b8f0c43e1db6e8b4c82167a3d36a98be76cacbd0993145
+SHA512: d6f39a3b75820d7226362552ac4ad3b31dc496b2005a7dd70fb0b347cb75097bffa744c83bf564203b5bef10b797caae91707fa5a7802284d3b1655a7c0c644a
+Description: rclone-amd64-1.76.0
+
+Package: rclone
+Architecture: arm64
+Version: 1.76.0
+Maintainer: rclone
+Filename: rclone_arm64_1.76.0.deb
+Size: 20777358
+MD5sum: 6560e7d600c7486a4bc41dce6318d790
+SHA1: efb11d3ec539af22674cadd63afb6d52901a8e93
+SHA256: cbf4057e3c5c464aad2dc4eae35cc59dc0680303d25ae4d305b94e6812f343ea
+SHA512: 684fd8c76a45b753e2e28b8c11a1abc7c109a0085e3f43836566a1feb14d3fe198956a7163c3210f4e6b9d0f29bc924b6d6f8c9307b26c1ed8167aa2e9dfcc5d
+Description: rclone-arm64-1.76.0
+
+Package: registry
+Architecture: amd64
+Version: 3.1.2
+Maintainer: registry
+Filename: registry_amd64_3.1.2.deb
+Size: 12254282
+MD5sum: 52eb8c75bb5781de66f7d62d7df459ef
+SHA1: 448a5bc11d6a46819746b0633d1f95018e341263
+SHA256: e85b3c1771590c559d7a16aed232ddf21d801ae9dba2359e59bde3ad9d054f64
+SHA512: 4e32d6c0b75944b7e8071ac076b0446df8c32f6fed95781496a1585372b7f78b9509a48533be9660152b634d1e9a7414aa3cabe20d94215d01d6483550d3b235
+Description: registry-amd64-3.1.2
+
+Package: registry
+Architecture: arm64
+Version: 3.1.2
+Maintainer: registry
+Filename: registry_arm64_3.1.2.deb
+Size: 10838340
+MD5sum: a9872647afc9112b33e731a946449279
+SHA1: bd309803da92507a346c37ed9acdae41ec2309fe
+SHA256: 8d76836f414ad91f208255b422bc6290fd152af1f596d9b60f7cafdd265fe3cb
+SHA512: 609c25fb9c8e38874876ccc4cd73e60ee956916e972516414300f2393b295f54568cdbb83ee760e1b04139bcaf8f4abfbf140119022330336f7acc113d773345
+Description: registry-arm64-3.1.2
+
+Package: s5cmd
+Architecture: amd64
+Version: 2.3.0
+Priority: optional
+Maintainer: Peak <packaging@peak.com>
+Installed-Size: 17244
+Filename: s5cmd_amd64_2.3.0.deb
+Size: 5239998
+MD5sum: ad129fecaf042139aef408017b2bebea
+SHA1: e9c83259205121ee06e1ef3ea18109cf341a599a
+SHA256: 75a272b579537e0de7ddbf27bb5c1b73fbf6df25b2405009f1c4ecd7f3e263d6
+SHA512: bcbadba1229d8d88b8561aa06d8b15fc34a286c0fcdb0f8002819bd0f07b28628c1d7659d6dc97d09c2001ff65d091ebe56aab39f2fc54d70e3ce5738427b235
+Homepage: https://github.com/peak/s5cmd
+Description: Very fast S3 and local filesystem execution tool. It comes with support
+ for a multitude of operations including tab completion and wildcard
+ support for files, which can be very handy for your object storage
+ workflow while working with large number of files.
+
+Package: s5cmd
+Architecture: arm64
+Version: 2.3.0
+Priority: optional
+Maintainer: Peak <packaging@peak.com>
+Installed-Size: 16960
+Filename: s5cmd_arm64_2.3.0.deb
+Size: 4765946
+MD5sum: 9eb211c7c7434b928802f6fab3003883
+SHA1: 3495db06b3486575a879cc80836e11e0f5ae60df
+SHA256: 1f6ea1534709563716c17a2b64a52513f94c63416b12d065ad7a0d8e4a57f9b9
+SHA512: 3f209da27ada1f118446fac05961a0db2e97cdc9bf6ed60664f7823aa16df8b9c5ae5fb93af68fc895946ee42b886820f9044324e73dbed70771f54d679eb941
+Homepage: https://github.com/peak/s5cmd
+Description: Very fast S3 and local filesystem execution tool. It comes with support
+ for a multitude of operations including tab completion and wildcard
+ support for files, which can be very handy for your object storage
+ workflow while working with large number of files.
+
+Package: sad
+Architecture: amd64
+Version: 0.4.33
+Maintainer: git@bigly.dog
+Filename: sad_amd64_0.4.33.deb
+Size: 1174110
+MD5sum: 982d5715eb34aae62bd1a36122df00a6
+SHA1: b808ce8f4d60ac6175c623d37368248843c4229f
+SHA256: fe3b69337be66923454064cd5553d9ad64d3eb579386cf97f705cd5c56e082b9
+SHA512: b16334af4c7ec3513c424097fa2517f1e6f1b571dbe23b320eb777808719348fc0c8c5abf87d37287f69ed1df69ca16a4a492232c3d705d9527b698273c4fa2e
+Description: Space Age seD | https://github.com/ms-jpq/sad
+
+Package: sad
+Architecture: arm64
+Version: 0.4.33
+Maintainer: git@bigly.dog
+Filename: sad_arm64_0.4.33.deb
+Size: 1125984
+MD5sum: 0440461599f62156cb39469da879c60f
+SHA1: 23e026801d9e654e840c59bf3eb5b1bf27f27e3c
+SHA256: c5783164acf4c69870258df28d5ecc3457ad465d6341caa1438e628ae66adf69
+SHA512: dbe9f3d2221485b92fd74616f0ec09d513c8c83f674bde5c128f71dfc69caf883f78010ad1f5d25f32783e10dc23c01d004751394ffa2d3fdc02cb7bd6423ba8
+Description: Space Age seD | https://github.com/ms-jpq/sad
+
+Package: smartdns
+Architecture: amd64
+Version: 48.5-RC1
+Maintainer: smartdns
+Filename: smartdns_amd64_48.5-RC1.deb
+Size: 1950820
+MD5sum: aacd0e8b3b393aba0cb76a17b8baad4c
+SHA1: 4dcc4d61b2fe5513f1ed6dcec9d851614b276129
+SHA256: e1c7202c71343f51efccad679e584f3302e5bae7626ad5feb06e9669beae2196
+SHA512: f08bf267b2df48ac630207113ffede3a69a10809094703025c3240021eb42871decb70c08eabf0bd52d0ca170fbe33ef190e33ff073e30b5041c2f5c389c910c
+Description: smartdns-amd64-48.5-RC1
+
+Package: smartdns
+Architecture: arm64
+Version: 48.5-RC1
+Maintainer: smartdns
+Filename: smartdns_arm64_48.5-RC1.deb
+Size: 1848798
+MD5sum: 9166a476aec89aa6e27235bfd03a0a5a
+SHA1: 02a17c50a326573c30b28367e19b9ccdfc7a46a4
+SHA256: 5df7a855a021d49d6862cda888a7bc550cfa5b5ef169a826daf74f302b5208f4
+SHA512: cd6d4b456d995a2bd1e3e0489aaf68132d3edde2de8ca5ffcb5eed1bccc8d3ce8b970ea37da23c2be2779c1f43c69ca7abe0a8b89773f87e931e9035da2f9f1a
+Description: smartdns-arm64-48.5-RC1
+
+Package: spotifyd
+Architecture: amd64
+Version: 0.4.2
+Maintainer: spotifyd
+Filename: spotifyd_amd64_0.4.2.deb
+Size: 4356566
+MD5sum: 5be1e11d6e1d44db048e3d20970ef8e1
+SHA1: 87c0b8003a4ee61296f79759371e0f3f66ecb912
+SHA256: 94d3dc91a76dbb4879fcd84ec1da7abbce8f777ace4d08b3c10ff76c368ecb1b
+SHA512: 3e1b68865b0f18cbe7118afdb630604017481d70ddd2435ea9bb0ec5a0510e64ea487f89901c782f75e9d5bc95b38e339aede3aa258e74db85f66bc3080557b8
+Description: spotifyd-amd64-0.4.2
+
+Package: spotifyd
+Architecture: arm64
+Version: 0.4.2
+Maintainer: spotifyd
+Filename: spotifyd_arm64_0.4.2.deb
+Size: 4216194
+MD5sum: ff836e3dbda5f3628f9cd6ecb074ec41
+SHA1: d16c277710b9a97372398812546a1186152a2d2f
+SHA256: bb4f7e09e343ec242a7ba25166ada39d3f16da9a3ef3db9b641b1757c622a1e7
+SHA512: 4d2f0b0f473706eb0a2b5f7b84e1805a1dfef941e9584ff187e30a8cc2b7aef1705185f1c44ec5865383e2311c235f9a02b0ec2afb20c69097df78fba9b485b1
+Description: spotifyd-arm64-0.4.2
+
+Package: starship
+Architecture: amd64
+Version: 1.27.0
+Maintainer: starship
+Filename: starship_amd64_1.27.0.deb
+Size: 3966130
+MD5sum: edf45ea4cbba897d9799071c0306ec19
+SHA1: 72f3ef7739962e60abe4a10df14ff5426bebb574
+SHA256: 506bc5d8365fedeb37b450073103af2c29b7dff3114347657b814b575be937df
+SHA512: 5c03743f8bf73c3c4fc334671127426f9b8cf690f8b8bd465a529a1f4db835d01134799a98782568acd99d4b0a4bb8ff20be032836cea489de22e1691027ae40
+Description: starship-amd64-1.27.0
+
+Package: starship
+Architecture: arm64
+Version: 1.27.0
+Maintainer: starship
+Filename: starship_arm64_1.27.0.deb
+Size: 3661312
+MD5sum: db010dbc7c94fabf52d2d749040dadc3
+SHA1: b76a77aeb65e2c4c9ac969d63dffc74c85f11711
+SHA256: 5100af1f7a7e61a463f4a05efaefe21156d1cc032ba618911dd4d01f4091988c
+SHA512: 6fb4b2c4faaa16e23e5ed73bf9adb8bbff35abbbf31268a62eaba2a9f985dd7a2f7e15e8f9c3530a3c058b8b0ea8c8a0f360973636cec14af3b93c98dd3ded7a
+Description: starship-arm64-1.27.0
+
+Package: tidy-viewer
+Architecture: amd64
+Version: 1.8.93-1
+Priority: optional
+Section: utility
+Maintainer: Alex Hallam <alexhallam6.28@gmail.com>
+Installed-Size: 7139
+Depends: libc6 (>= 2.34)
+Filename: tidy-viewer_amd64_1.8.93.deb
+Size: 2069584
+MD5sum: 56c89c6ec3d8521addd16b0f58fc5002
+SHA1: 09e587e0a0f64047c2f303b35fc9fc1d27346f25
+SHA256: ed1b32f1c4fac6e048a49e98abe43282abf9957d77c2c9f05839aff04fd4e4a5
+SHA512: c83099f42484a66b5fab8b6246f0e27d42561287443dd7e5c94be4fc7a2ef0dac66dce013379d2ec43311f798c483110bdead40ea5e1be656df0be1b02695713
+Homepage: https://github.com/alexhallam/tv
+Description: Head, but for CSV files and with color
+ Tidy Viewer (tv) is a csv pretty printer that uses column styling to maximize
+ viewer enjoyment.
+
+Package: tmux
+Architecture: amd64
+Version: 3.8
+Maintainer: tmux
+Filename: tmux_amd64_3.8.deb
+Size: 1324608
+MD5sum: 9a4a968a7060469b86abbd440ebc4bbf
+SHA1: c564c55e2ad65f5ff90b71271c2e304d3335ebf9
+SHA256: 8fc007c723edc32ede3192cdb7da9a29f5148ad8f1678e89ca2aba2edf4a1d91
+SHA512: 640777f7afe0dbbc08b571bf49af047f9764c3ffe4f798eeba4f4b142b91b94463d3f93c57426da7d6d944338db8adc4551a0ade025dff81660743d0ce904d26
+Description: tmux-amd64-3.8
+
+Package: tokei
+Architecture: amd64
+Version: 12.1.2
+Maintainer: tokei
+Filename: tokei_amd64_12.1.2.deb
+Size: 1641248
+MD5sum: 453984e96eda318557dc8d204b4e3faf
+SHA1: 219550f3906fa27484104a3dc56b34c1f207eda0
+SHA256: 7a30a2468cfeb814086137a5c16abd3ade94f8d502e1f92ca421d8e153aabc17
+SHA512: 0a8412dea75ea80a5f4d9a2621ffa035085a2f03ba0324a062923161d3542b4918f6ba1edfa249218859509d778d9d70bfa58829d5cd97d38aa863a742ce43e1
+Description: tokei-amd64-12.1.2
+
+Package: tokei
+Architecture: arm64
+Version: 12.1.2
+Maintainer: tokei
+Filename: tokei_arm64_12.1.2.deb
+Size: 1563856
+MD5sum: 83a8c0adad534ca967be9f645f2b76e8
+SHA1: 4cd8abc8103b5d2dd10eea2cda03d58a2c682b0e
+SHA256: d78f7a4621dec73c2d2deec66b873f0d797cb93f6448a5313a0cd564aace7627
+SHA512: d6b05c1ac27b3e1ca602b8f40e4541ad52f8db67e67bd928cf0eeacf6601a21e1eecd86cb32dc3a94596d6b24877a8d8cee1cf606c2ce22a6f1c0f44ffca2ca1
+Description: tokei-arm64-12.1.2
+
+Package: ubuntu-24.04-server-cloudimg-amd64-initrd-generic
+Architecture: amd64
+Version: 20261017
+Maintainer: ubuntu-24.04-server-cloudimg-amd64-initrd-generic
+Filename: ubuntu-24.04-server-cloudimg-amd64-initrd-generic_amd64_20261017.deb
+Size: 30328908
+MD5sum: 990c7e99ed96237e3f92381aeb960c7a
+SHA1: 7c3f238444ca51010132a969c1696e38a19bf7fb
+SHA256: a73ebf31f92e35e8119d4110156e34995a9198959c2c207b5a83992d7d92cadf
+SHA512: 262bcd40dff973bf7573ff8e04af97959ec361ff9652cf7d03a52bb42c239f1781cb389f95f8f1a3f50b23a708115e0a5d5ca42669d818c13dee5de0541f2a72
+Description: ubuntu-24.04-server-cloudimg-amd64-initrd-generic-amd64-20261017
+
+Package: ubuntu-24.04-server-cloudimg-amd64-vmlinuz-generic
+Architecture: amd64
+Version: 20261017
+Maintainer: ubuntu-24.04-server-cloudimg-amd64-vmlinuz-generic
+Filename: ubuntu-24.04-server-cloudimg-amd64-vmlinuz-generic_amd64_20261017.deb
+Size: 14833094
+MD5sum: 9c0c1e9ac7865766c0696ee682bcb403
+SHA1: e8b4e3fb4e9dd8e6e6c0728dda75d90148ff625d
+SHA256: 00426565d6471b47847ca42b8bba618e4b037c6904bed9914c681507fb6d1719
+SHA512: 713494d56c991a3224683dd4f26949a9c1c19c75f2fc3873dcc302041832e1f1a778ef53f472472d1602cddf761a8f2d65ecdc6c16ad7d620b8b955fb5c9a852
+Description: ubuntu-24.04-server-cloudimg-amd64-vmlinuz-generic-amd64-20261017
+
+Package: ubuntu-24.04-server-cloudimg-arm64-initrd-generic
+Architecture: arm64
+Version: 20261017
+Maintainer: ubuntu-24.04-server-cloudimg-arm64-initrd-generic
+Filename: ubuntu-24.04-server-cloudimg-arm64-initrd-generic_arm64_20261017.deb
+Size: 28938530
+MD5sum: 0b9d23ca96e38684a6837ae7e18333a7
+SHA1: b9b0a3458bb55c5d0f3c83ac645048abf7e8bebc
+SHA256: fc25b463ee990a7bb8b5a53aec7ac0c7a0d64932289b88e4834fa4f32351b09f
+SHA512: 673498849a4177c85ffe2089651cb9c8bcfcfb4d91998be8e2551b79e493b080408ee0b489b934c0c6ce53cd0c9f36703eb6e3ef2db01235db75f7785454f029
+Description: ubuntu-24.04-server-cloudimg-arm64-initrd-generic-arm64-20261017
+
+Package: ubuntu-24.04-server-cloudimg-arm64-vmlinuz-generic
+Architecture: arm64
+Version: 20261017
+Maintainer: ubuntu-24.04-server-cloudimg-arm64-vmlinuz-generic
+Filename: ubuntu-24.04-server-cloudimg-arm64-vmlinuz-generic_arm64_20261017.deb
+Size: 18301716
+MD5sum: 9c348c244c32148ac35fbc53577ce64f
+SHA1: c3ef5207048ba53d9c8318b2d4cfa6d263422c75
+SHA256: f18085b4457b47e606eda9464d91b4717053397e22f982c2193efa312ab2680a
+SHA512: 6c54535ffdd8e295774cf646efe59a65acc068bf731dc909b08cc31db6eb6b0fdda430dfe6bc4a8d80e99467326109bc660ba19df1a12aafcce00b77cbc4f0d5
+Description: ubuntu-24.04-server-cloudimg-arm64-vmlinuz-generic-arm64-20261017
+
+Package: uctags
+Architecture: amd64
+Version: 2026.10.08
+Priority: optional
+Essential: no
+Section: custom
+Maintainer: https://ctags.io/
+Bugs: https://github.com/universal-ctags/ctags/issues
+Installed-Size: 6368
+Filename: uctags_amd64_2026.10.08.deb
+Size: 1862410
+MD5sum: ae398e5ec667cb18036af9c0d2a67289
+SHA1: 53cc9a66aa9076faddbcb093fd9a21bc3181b895
+SHA256: 5ef734d909d062d5bd74696d07c3e34f287b8e4719b7a1d7df8a3c35d5021a62
+SHA512: 910b12239865ba48db6913db428bcd1cf436b7c35f6a2c7fc9be3f6ddf47ee8e0f57c698d656e14b7d48b531e19ee23b74a728e2cbf966e36ea12353f010249e
+Homepage: https://ctags.io/
+Description: Maintained ctags implementation
+
+Package: uctags
+Architecture: aarch64
+Version: 2026.10.08
+Priority: optional
+Essential: no
+Section: custom
+Maintainer: https://ctags.io/
+Bugs: https://github.com/universal-ctags/ctags/issues
+Installed-Size: 6700
+Filename: uctags_arm64_2026.10.08.deb
+Size: 1874196
+MD5sum: 90f40c520c6c669a7f9f53140d29c0bd
+SHA1: f17fc4209e5e66c6553619639cf2365991606acb
+SHA256: e8ab998ea447cddf41b4081a2506984f33c283d1e6e5428abc25d1da0d584ec8
+SHA512: b15075f8f0d36b7970b4b7f032099501d6af3ecbc1fa2609bff0909f07f3bc13ca4af72498aab47fb05417a854caa9d7a31db9b98d597cbd287c536caf4cc680
+Homepage: https://ctags.io/
+Description: Maintained ctags implementation
+
+Package: versitygw
+Architecture: amd64
+Version: 1:1.11.0-1
+Priority: optional
+Section: net
+Maintainer: Ben McClelland <ben.mcclelland@versity.com>
+Installed-Size: 72250
+Filename: versitygw_amd64_1.11.0.deb
+Size: 34065286
+MD5sum: 88da6f5a89204d950fe1b5cbd455076d
+SHA1: 72e7d5ddc338680ac52b6276619de87263dc0a58
+SHA256: 546778afa37d51cef6a9bccab7c652bc5ff8ee16fc92fd9332573d1d026c278e
+SHA512: 5c128384a19081bd32831ee987a5ef91743a0aa60175357e8a1c790cbc77a67c23d6d39a390e38c8cbbc1e5efb4aab66bbe65da354e89bf943764cd114ec0ee8
+Homepage: https://github.com/versity/versitygw
+Description: The Versity S3 Gateway.
+ A high-performance tool facilitating translation between AWS S3 API
+ requests and various backend storage systems, including POSIX file
+ backend storage. Its stateless architecture enables deployment in
+ clusters for increased throughput, distributing requests across gateways
+ for optimal performance. With a focus on modularity, it supports future
+ extensions for additional backend systems.
+
+Package: versitygw
+Architecture: arm64
+Version: 1:1.11.0-1
+Priority: optional
+Section: net
+Maintainer: Ben McClelland <ben.mcclelland@versity.com>
+Installed-Size: 65848
+Filename: versitygw_arm64_1.11.0.deb
+Size: 31112472
+MD5sum: e647410c66a489a4567c49d7137d8bb7
+SHA1: 8154717cf3beaedf11dc75ad30b6a36bb053cf36
+SHA256: e6be5cf17d2ebe91b5eba301c53f53c68a5b0c3988a6e23c30437b55a50ae869
+SHA512: 226fe7394946b085c37460d287dcda15f0c6d27f7f5c4e049880fc5cc34c1a5045d7d67da36d38f35513f29c30c40123215ef6359ac63379849906c1f1fcc36c
+Homepage: https://github.com/versity/versitygw
+Description: The Versity S3 Gateway.
+ A high-performance tool facilitating translation between AWS S3 API
+ requests and various backend storage systems, including POSIX file
+ backend storage. Its stateless architecture enables deployment in
+ clusters for increased throughput, distributing requests across gateways
+ for optimal performance. With a focus on modularity, it supports future
+ extensions for additional backend systems.
+
+Package: watchexec-cli
+Architecture: amd64
+Version: 2.8.0-1
+Priority: optional
+Section: utility
+Maintainer: Félix Saparelli <felix@passcod.name>
+Installed-Size: 9413
+Depends: libc6, libgcc-s1
+Filename: watchexec_amd64_2.8.0.deb
+Size: 2950760
+MD5sum: 0250e3132a4b03e6d1e077ee976f3f0c
+SHA1: d313cfb207b5d187d1c25d095e02737fd74f129c
+SHA256: 6c0f565d233643e04c0b1711129f42fd3105c2090d50932f4c4b9cb0c5f40142
+SHA512: d0a10907d0d4c1917afe40120b633e08b89c3e661543602d81826826c0f6dd6a310729790099a3a2dd0561b584ab3b40a17e5a46e1232566111047d521f040c7
+Homepage: https://watchexec.github.io
+Description: Executes commands in response to file modifications
+ # Watchexec CLI
+ .
+ A simple standalone tool that watches a path and runs a command whenever it
+ detects modifications.
+ .
+ Example use cases:
+ .
+ * Automatically run unit tests
+ * Run linters/syntax checkers
+ .
+ ## Features
+ .
+ * Simple invocation and use
+ * Runs on Linux, Mac, Windows, and more
+ * Monitors current directory and all subdirectories for changes
+     * Uses efficient event polling mechanism (on Linux, Mac, Windows, BSD)
+ * Coalesces multiple filesystem events into one, for editors that use
+ swap/backup files during saving
+ * By default, uses `.gitignore`, `.ignore`, and other such files to determine
+ which files to ignore notifications for
+ * Support for watching files with a specific extension
+ * Support for filtering/ignoring events based on [glob
+ patterns](https://docs.rs/globset/*/globset/#syntax)
+ * Launches the command in a new process group (can be disabled with
+ `--no-process-group`)
+ * Optionally clears screen between executions
+ * Optionally restarts the command with every modification (good for servers)
+ * Optionally sends a desktop notification on command start and end
+ * Does not require a language runtime
+ * With `--emit-events-to=environment`, sets the following environment variables
+ in the process:
+ .
+     `$WATCHEXEC_COMMON_PATH` is set to the longest common path of all of the
+ below variables, and so should be prepended to each path to obtain the
+ full/real path.
+ .
+     | Variable name | Event kind |
+     |---|---|
+     | `$WATCHEXEC_CREATED_PATH` | files/folders were created |
+     | `$WATCHEXEC_REMOVED_PATH` | files/folders were removed |
+     | `$WATCHEXEC_RENAMED_PATH` | files/folders were renamed |
+     | `$WATCHEXEC_WRITTEN_PATH` | files/folders were modified |
+     | `$WATCHEXEC_META_CHANGED_PATH` | files/folders' metadata were modified |
+     | `$WATCHEXEC_OTHERWISE_CHANGED_PATH` | every other kind of event |
+ .
+     These variables may contain multiple paths: these are separated by the
+ platform's path separator, as with the `PATH` system environment variable. On
+ Unix that is `:`, and on Windows `;`. Within each variable, paths are
+ deduplicated and sorted in binary order (i.e. neither Unicode nor locale
+ aware).
+ .
+     Event emission is disabled by default (`--emit-events-to=none`). Use
+ `--emit-events-to=json-stdio` to send JSON events to the command's standard
+ input instead.
+ .
+ ## Anti-Features
+ .
+ * Not tied to any particular language or ecosystem
+ * Not tied to Git or the presence of a repository/project
+ * Does not require a cryptic command line involving `xargs`
+ .
+ ## Usage Examples
+ .
+ Watch all JavaScript, CSS and HTML files in the current directory and all
+ subdirectories for changes, running `make` when a change is detected:
+ .
+     $ watchexec --exts js,css,html make
+ .
+ Call `make test` when any file changes in this directory/subdirectory, except
+ for everything below `target`:
+ .
+     $ watchexec -i "target/**" make test
+ .
+ Call `ls -la` when any file changes in this directory/subdirectory:
+ .
+     $ watchexec -- ls -la
+ .
+ Call/restart `python server.py` when any Python file in the current directory
+ (and all subdirectories) changes:
+ .
+     $ watchexec -e py -r python server.py
+ .
+ Call/restart `my_server` when any file in the current directory (and all
+ subdirectories) changes, sending `SIGKILL` to stop the command:
+ .
+     $ watchexec -r --stop-signal SIGKILL my_server
+ .
+ Send a SIGHUP to the command upon changes (Note: using `-n` here we're
+ executing `my_server` directly, instead of wrapping it in a shell:
+ .
+     $ watchexec -n --signal SIGHUP my_server
+ .
+ Run `make` when any file changes, using the `.gitignore` file in the current
+ directory to filter:
+ .
+     $ watchexec make
+ .
+ Run `make` when any file in `lib` or `src` changes:
+ .
+     $ watchexec -w lib -w src make
+ .
+ Run `bundle install` when the `Gemfile` changes:
+ .
+     $ watchexec -w Gemfile bundle install
+ .
+ Run two commands:
+ .
+     $ watchexec 'date; make'
+ .
+ Get desktop ("toast") notifications when the command starts and finishes:
+ .
+     $ watchexec -N go build
+ .
+ Only run when files are created:
+ .
+     $ watchexec --fs-events create -- s3 sync . s3://my-bucket
+ .
+ If you come from `entr`, note that the watchexec command is run in a shell by
+ default. You can use `-n` or `--shell=none` to not do that:
+ .
+     $ watchexec -n -- echo ';' lorem ipsum
+ .
+ On Windows, you may prefer to use Powershell:
+ .
+     $ watchexec --shell=pwsh -- Test-Connection example.com
+ .
+ You can eschew running commands entirely and get a stream of events to process
+ on your own:
+ .
+ ```console
+ $ watchexec --emit-events-to=json-stdio --only-emit-events
+ .
+ {"tags":[{"kind":"source","source":"filesystem"},{"kind":"fs","simple":"modify","full":"Modify(Data(Any))"},{"kind":"path","absolute":"/home/code/rust/watchexec/crates/cli/README.md","filetype":"file"}]}
+ {"tags":[{"kind":"source","source":"filesystem"},{"kind":"fs","simple":"modify","full":"Modify(Data(Any))"},{"kind":"path","absolute":"/home/code/rust/watchexec/crates/lib/Cargo.toml","filetype":"file"}]}
+ {"tags":[{"kind":"source","source":"filesystem"},{"kind":"fs","simple":"modify","full":"Modify(Data(Any))"},{"kind":"path","absolute":"/home/code/rust/watchexec/crates/cli/src/args.rs","filetype":"file"}]}
+ ```
+ .
+ Print the time commands take to run:
+ .
+ ```console
+ $ watchexec --timings -- make
+ [Running: make]
+ ...
+ [Command was successful, lasted 52.748081074s]
+ ```
+ .
+ ## Installation
+ .
+ ### Package manager
+ .
+ Watchexec is in many package managers. A full list of [known
+ packages](../../doc/packages.md) is available,
+ and there may be more out there! Please contribute any you find to the list :)
+ .
+ Common package managers:
+ .
+ - Alpine: `$ apk add watchexec`
+ - ArchLinux: `$ pacman -S watchexec`
+ - Nix: `$ nix-shell -p watchexec`
+ - Debian/Ubuntu via [apt.cli.rs](https://apt.cli.rs): `$ apt install watchexec`
+ - Homebrew on Mac:  `$ brew install watchexec`
+ - Chocolatey on Windows: `#> choco install watchexec`
+ .
+ ### [Binstall](https://github.com/cargo-bins/cargo-binstall)
+ .
+     $ cargo binstall watchexec-cli
+ .
+ ### Pre-built binaries
+ .
+ Use the download section on
+ [Github](https://github.com/watchexec/watchexec/releases/latest)
+ or [the website](https://watchexec.github.io/downloads/) to obtain the package
+ appropriate for your
+ platform and architecture, extract it, and place it in your `PATH`.
+ .
+ There are also Debian/Ubuntu (DEB) and Fedora/RedHat (RPM) packages.
+ .
+ Checksums and signatures are available.
+ .
+ ### Cargo (from source)
+ .
+ Only the latest Rust stable is supported, but older versions may work.
+ .
+     $ cargo install watchexec-cli
+ .
+ ## Shell completions
+ .
+ Currently available shell completions:
+ .
+ - bash: `completions/bash` should be installed to
+ `/usr/share/bash-completion/completions/watchexec`
+ - elvish: `completions/elvish` should be installed to
+ `$XDG_CONFIG_HOME/elvish/completions/`
+ - fish: `completions/fish` should be installed to
+ `/usr/share/fish/vendor_completions.d/watchexec.fish`
+ - nu: `completions/nu` should be installed to
+ `$XDG_CONFIG_HOME/nu/completions/`
+ - powershell: `completions/powershell` should be installed to `$PROFILE/`
+ - zsh: `completions/zsh` should be installed to
+ `/usr/share/zsh/site-functions/_watchexec`
+ .
+ If not bundled, you can generate completions for your shell with `watchexec
+ --completions <shell>`.
+ .
+ ## Manual
+ .
+ There's a manual page at `doc/watchexec.1`. Install it to
+ `/usr/share/man/man1/`.
+ If not bundled, you can generate a manual page with `watchexec --manual >
+ /path/to/watchexec.1`, or view it inline with `watchexec --manual` (requires
+ `man`).
+ .
+ You can also [read a text version](../../doc/watchexec.1.md).
+ .
+ Note that it is automatically generated from the help text, so it is not as
+ pretty as a carefully hand-written one.
+ .
+ ## Advanced builds
+ .
+ These are additional options available with custom builds by setting features:
+ .
+ ### PID1
+ .
+ If you're using Watchexec as PID1 (most frequently in containers or
+ namespaces), and it's not doing what you expect, you can create a build with
+ PID1 early logging: `--features pid1-withlog`.
+ .
+ If you don't need PID1 support, or if you're doing something that conflicts
+ with this program's PID1 support, you can disable it with
+ `--no-default-features`.
+ .
+ ### Eyra
+ .
+ [Eyra](https://github.com/sunfishcode/eyra) is a system to build Linux programs
+ with no dependency on C code (in the libc path). To build Watchexec like this,
+ use `--features eyra` and a Nightly compiler.
+ .
+ This feature also lets you get early logging into program startup, with
+ `RUST_LOG=trace`.
+
+Package: watchexec-cli
+Architecture: arm64
+Version: 2.8.0-1
+Priority: optional
+Section: utility
+Maintainer: Félix Saparelli <felix@passcod.name>
+Installed-Size: 8334
+Depends: libc6, libgcc-s1
+Filename: watchexec_arm64_2.8.0.deb
+Size: 2541872
+MD5sum: 3c2880a04b2aebc87e77ab00dc2011e4
+SHA1: c34b435ca691ad7aa1a5850ca5bd2fdbd7a844bf
+SHA256: 999721dbf57801c524a01736b55753c7c6164995370e665721d1a70026139f07
+SHA512: 9f9d3a63e7c25233c8377d3bffd9bd26832ad65ecf46368422d9649b868a49121ec1b73e9ef476e23e8b53c05adcebe68dc6d2af5d5f2ac9151eb3014ed0b2eb
+Homepage: https://watchexec.github.io
+Description: Executes commands in response to file modifications
+ # Watchexec CLI
+ .
+ A simple standalone tool that watches a path and runs a command whenever it
+ detects modifications.
+ .
+ Example use cases:
+ .
+ * Automatically run unit tests
+ * Run linters/syntax checkers
+ .
+ ## Features
+ .
+ * Simple invocation and use
+ * Runs on Linux, Mac, Windows, and more
+ * Monitors current directory and all subdirectories for changes
+     * Uses efficient event polling mechanism (on Linux, Mac, Windows, BSD)
+ * Coalesces multiple filesystem events into one, for editors that use
+ swap/backup files during saving
+ * By default, uses `.gitignore`, `.ignore`, and other such files to determine
+ which files to ignore notifications for
+ * Support for watching files with a specific extension
+ * Support for filtering/ignoring events based on [glob
+ patterns](https://docs.rs/globset/*/globset/#syntax)
+ * Launches the command in a new process group (can be disabled with
+ `--no-process-group`)
+ * Optionally clears screen between executions
+ * Optionally restarts the command with every modification (good for servers)
+ * Optionally sends a desktop notification on command start and end
+ * Does not require a language runtime
+ * With `--emit-events-to=environment`, sets the following environment variables
+ in the process:
+ .
+     `$WATCHEXEC_COMMON_PATH` is set to the longest common path of all of the
+ below variables, and so should be prepended to each path to obtain the
+ full/real path.
+ .
+     | Variable name | Event kind |
+     |---|---|
+     | `$WATCHEXEC_CREATED_PATH` | files/folders were created |
+     | `$WATCHEXEC_REMOVED_PATH` | files/folders were removed |
+     | `$WATCHEXEC_RENAMED_PATH` | files/folders were renamed |
+     | `$WATCHEXEC_WRITTEN_PATH` | files/folders were modified |
+     | `$WATCHEXEC_META_CHANGED_PATH` | files/folders' metadata were modified |
+     | `$WATCHEXEC_OTHERWISE_CHANGED_PATH` | every other kind of event |
+ .
+     These variables may contain multiple paths: these are separated by the
+ platform's path separator, as with the `PATH` system environment variable. On
+ Unix that is `:`, and on Windows `;`. Within each variable, paths are
+ deduplicated and sorted in binary order (i.e. neither Unicode nor locale
+ aware).
+ .
+     Event emission is disabled by default (`--emit-events-to=none`). Use
+ `--emit-events-to=json-stdio` to send JSON events to the command's standard
+ input instead.
+ .
+ ## Anti-Features
+ .
+ * Not tied to any particular language or ecosystem
+ * Not tied to Git or the presence of a repository/project
+ * Does not require a cryptic command line involving `xargs`
+ .
+ ## Usage Examples
+ .
+ Watch all JavaScript, CSS and HTML files in the current directory and all
+ subdirectories for changes, running `make` when a change is detected:
+ .
+     $ watchexec --exts js,css,html make
+ .
+ Call `make test` when any file changes in this directory/subdirectory, except
+ for everything below `target`:
+ .
+     $ watchexec -i "target/**" make test
+ .
+ Call `ls -la` when any file changes in this directory/subdirectory:
+ .
+     $ watchexec -- ls -la
+ .
+ Call/restart `python server.py` when any Python file in the current directory
+ (and all subdirectories) changes:
+ .
+     $ watchexec -e py -r python server.py
+ .
+ Call/restart `my_server` when any file in the current directory (and all
+ subdirectories) changes, sending `SIGKILL` to stop the command:
+ .
+     $ watchexec -r --stop-signal SIGKILL my_server
+ .
+ Send a SIGHUP to the command upon changes (Note: using `-n` here we're
+ executing `my_server` directly, instead of wrapping it in a shell:
+ .
+     $ watchexec -n --signal SIGHUP my_server
+ .
+ Run `make` when any file changes, using the `.gitignore` file in the current
+ directory to filter:
+ .
+     $ watchexec make
+ .
+ Run `make` when any file in `lib` or `src` changes:
+ .
+     $ watchexec -w lib -w src make
+ .
+ Run `bundle install` when the `Gemfile` changes:
+ .
+     $ watchexec -w Gemfile bundle install
+ .
+ Run two commands:
+ .
+     $ watchexec 'date; make'
+ .
+ Get desktop ("toast") notifications when the command starts and finishes:
+ .
+     $ watchexec -N go build
+ .
+ Only run when files are created:
+ .
+     $ watchexec --fs-events create -- s3 sync . s3://my-bucket
+ .
+ If you come from `entr`, note that the watchexec command is run in a shell by
+ default. You can use `-n` or `--shell=none` to not do that:
+ .
+     $ watchexec -n -- echo ';' lorem ipsum
+ .
+ On Windows, you may prefer to use Powershell:
+ .
+     $ watchexec --shell=pwsh -- Test-Connection example.com
+ .
+ You can eschew running commands entirely and get a stream of events to process
+ on your own:
+ .
+ ```console
+ $ watchexec --emit-events-to=json-stdio --only-emit-events
+ .
+ {"tags":[{"kind":"source","source":"filesystem"},{"kind":"fs","simple":"modify","full":"Modify(Data(Any))"},{"kind":"path","absolute":"/home/code/rust/watchexec/crates/cli/README.md","filetype":"file"}]}
+ {"tags":[{"kind":"source","source":"filesystem"},{"kind":"fs","simple":"modify","full":"Modify(Data(Any))"},{"kind":"path","absolute":"/home/code/rust/watchexec/crates/lib/Cargo.toml","filetype":"file"}]}
+ {"tags":[{"kind":"source","source":"filesystem"},{"kind":"fs","simple":"modify","full":"Modify(Data(Any))"},{"kind":"path","absolute":"/home/code/rust/watchexec/crates/cli/src/args.rs","filetype":"file"}]}
+ ```
+ .
+ Print the time commands take to run:
+ .
+ ```console
+ $ watchexec --timings -- make
+ [Running: make]
+ ...
+ [Command was successful, lasted 52.748081074s]
+ ```
+ .
+ ## Installation
+ .
+ ### Package manager
+ .
+ Watchexec is in many package managers. A full list of [known
+ packages](../../doc/packages.md) is available,
+ and there may be more out there! Please contribute any you find to the list :)
+ .
+ Common package managers:
+ .
+ - Alpine: `$ apk add watchexec`
+ - ArchLinux: `$ pacman -S watchexec`
+ - Nix: `$ nix-shell -p watchexec`
+ - Debian/Ubuntu via [apt.cli.rs](https://apt.cli.rs): `$ apt install watchexec`
+ - Homebrew on Mac:  `$ brew install watchexec`
+ - Chocolatey on Windows: `#> choco install watchexec`
+ .
+ ### [Binstall](https://github.com/cargo-bins/cargo-binstall)
+ .
+     $ cargo binstall watchexec-cli
+ .
+ ### Pre-built binaries
+ .
+ Use the download section on
+ [Github](https://github.com/watchexec/watchexec/releases/latest)
+ or [the website](https://watchexec.github.io/downloads/) to obtain the package
+ appropriate for your
+ platform and architecture, extract it, and place it in your `PATH`.
+ .
+ There are also Debian/Ubuntu (DEB) and Fedora/RedHat (RPM) packages.
+ .
+ Checksums and signatures are available.
+ .
+ ### Cargo (from source)
+ .
+ Only the latest Rust stable is supported, but older versions may work.
+ .
+     $ cargo install watchexec-cli
+ .
+ ## Shell completions
+ .
+ Currently available shell completions:
+ .
+ - bash: `completions/bash` should be installed to
+ `/usr/share/bash-completion/completions/watchexec`
+ - elvish: `completions/elvish` should be installed to
+ `$XDG_CONFIG_HOME/elvish/completions/`
+ - fish: `completions/fish` should be installed to
+ `/usr/share/fish/vendor_completions.d/watchexec.fish`
+ - nu: `completions/nu` should be installed to
+ `$XDG_CONFIG_HOME/nu/completions/`
+ - powershell: `completions/powershell` should be installed to `$PROFILE/`
+ - zsh: `completions/zsh` should be installed to
+ `/usr/share/zsh/site-functions/_watchexec`
+ .
+ If not bundled, you can generate completions for your shell with `watchexec
+ --completions <shell>`.
+ .
+ ## Manual
+ .
+ There's a manual page at `doc/watchexec.1`. Install it to
+ `/usr/share/man/man1/`.
+ If not bundled, you can generate a manual page with `watchexec --manual >
+ /path/to/watchexec.1`, or view it inline with `watchexec --manual` (requires
+ `man`).
+ .
+ You can also [read a text version](../../doc/watchexec.1.md).
+ .
+ Note that it is automatically generated from the help text, so it is not as
+ pretty as a carefully hand-written one.
+ .
+ ## Advanced builds
+ .
+ These are additional options available with custom builds by setting features:
+ .
+ ### PID1
+ .
+ If you're using Watchexec as PID1 (most frequently in containers or
+ namespaces), and it's not doing what you expect, you can create a build with
+ PID1 early logging: `--features pid1-withlog`.
+ .
+ If you don't need PID1 support, or if you're doing something that conflicts
+ with this program's PID1 support, you can disable it with
+ `--no-default-features`.
+ .
+ ### Eyra
+ .
+ [Eyra](https://github.com/sunfishcode/eyra) is a system to build Linux programs
+ with no dependency on C code (in the libc path). To build Watchexec like this,
+ use `--features eyra` and a Nightly compiler.
+ .
+ This feature also lets you get early logging into program startup, with
+ `RUST_LOG=trace`.
+
+Package: xray-dat
+Architecture: all
+Version: 26.11.9
+Maintainer: xray-dat
+Depends: xray
+Filename: xray-dat_all_26.11.9.deb
+Size: 1433032
+MD5sum: 6bc53beffe617ac59618f0ff1715eee6
+SHA1: 956486dcef69bb48fb8be409ead4ca49372f2710
+SHA256: dc213f0612aa0ddd80e68e4893abe2cbfe6b02d89e8a2614bc73702502f38673
+SHA512: 485cba69ba83f0fa514ae247a032b85ff58388513ffbc25b16f723fd3943a7d5d5584a8d07308bfe1d0cf58a4e3dcae5c4a7acea71509f277c20eb389a8ca434
+Description: xray-dat-all-26.11.9
+
+Package: xray
+Architecture: amd64
+Version: 26.11.9
+Maintainer: xray
+Filename: xray_amd64_26.11.9.deb
+Size: 10980364
+MD5sum: dfa35892fbbac6b1803301df0abb35a3
+SHA1: 1909c8dd2029c2f0fddf87606b81b002eca7e8db
+SHA256: 54b0f465d8110dcab60b7954206474b28f649230d8c7c7959a27850ec3100211
+SHA512: 7e69e3eb37aae59c8fd8e38e0ddbced07a900be344657808537e87a5ec2577e7db3c20e8bdd30af2db8929e032f54bdec04aeaa467cf5f31aad26bd56a5a159f
+Description: xray-amd64-26.11.9
+
+Package: xray
+Architecture: arm64
+Version: 26.11.9
+Maintainer: xray
+Filename: xray_arm64_26.11.9.deb
+Size: 9582906
+MD5sum: a3275a80f4ad769e848546f6279ac635
+SHA1: 6e78061082380e554e703affaaba1e06a7d22154
+SHA256: a1c364973694ba96e319bce2b56771ae680e7c997ac8e01d3dba28e9bb52ea58
+SHA512: 9d4bb281272f0377dcd653c3814f492c4f9d03648cee1bf3ebcfbf455cc73277fc9cdf4e8786587898fabc1437b6b96f1663f41a8b546cfe0fb4d053ffca3269
+Description: xray-arm64-26.11.9
+
+Package: xsv
+Architecture: amd64
+Version: 0.13.0
+Maintainer: xsv
+Filename: xsv_amd64_0.13.0.deb
+Size: 5515568
+MD5sum: f5468148790fc901b07635104e4c1bcb
+SHA1: a86d8e9d81109df7adedccd84931dba0a2d3a936
+SHA256: de4798a8e026e367b0bd90bada502d46fb3de1fe87538c3cf4a982070e3fdb8b
+SHA512: 43015db997f9bfe9544da692f7be45a7521643d5afa07758eedc617ab2547c3e59416a7b9ec7b62d117ccf2bc5726ca2f07a20486c4a2dccd1beadc4b0608daa
+Description: xsv-amd64-0.13.0
+
+Package: yazi
+Architecture: amd64
+Version: 26.9.1
+Maintainer: yazi
+Filename: yazi_amd64_26.9.1.deb
+Size: 7989784
+MD5sum: 3293206f58200127e9e06b98c8e745a8
+SHA1: f953c20d9f6545186d5fea230fe001aeefdaf5d7
+SHA256: 7f448e2809203e7419c9fc3c7ec2d93b06afcb4a7e5ed6fe72a844ca0bc1f91b
+SHA512: b141acbbb2fc2a8401819aeb54e5a18cd9144f92c5a94869db4b165831abca2f185cde476a4c7d53ce722c8c6623ecf91346fd0587aaf613eedd338452402a08
+Description: yazi-amd64-26.9.1
+
+Package: yazi
+Architecture: arm64
+Version: 26.9.1
+Maintainer: yazi
+Filename: yazi_arm64_26.9.1.deb
+Size: 7751150
+MD5sum: 1ddd233791999051d6e30fac2c723fcc
+SHA1: a4add79c94c7aa11b317c265e9c0bf81382b59ae
+SHA256: dbbd54ca4fd11400cf4ce1d80b3d63c143522144308ceed2aae6935bd5a22a82
+SHA512: d9d5adbe2690e6c7a8e7ce1b8c17eab02336b9b55d347003c69a7b497ea9aacd2f8c628b03a3af1245fdf6a586f0429fe7e276203d901ee1ddf3a7440d21e380
+Description: yazi-arm64-26.9.1
+
+Package: yq
+Architecture: amd64
+Version: 4.54.3
+Maintainer: yq
+Filename: yq_amd64_4.54.3.deb
+Size: 5244552
+MD5sum: 3a8b0f71d53db8ce55e3a917571a41f6
+SHA1: f38ff30f6082a022873d890a7548cf68a627f118
+SHA256: 52b5a11c0651a4b23a592e439062cdc72ea598d244276b6f05a0132745a76713
+SHA512: 32736766abc094d3da75e50dbbd5069113b039370b49cdb09e00fca715940467d3c25956c75c6b66ba46551f2c41636097fbfd0c8440506fe76297b675d6ce16
+Description: yq-amd64-4.54.3
+
+Package: yq
+Architecture: arm64
+Version: 4.54.3
+Maintainer: yq
+Filename: yq_arm64_4.54.3.deb
+Size: 4628730
+MD5sum: a2e8e55698919aeee475bae54b8b5bad
+SHA1: b0245f83946c8d7ceb529aab07f0183e7f81bc80
+SHA256: 132744f6f7eb8354c4992af89da154f1cf39412ec944532cb13f7e072d7b7567
+SHA512: 748fddd96dca779805f98b120d4d07d358a55b1faeb8d200479699159bb151a4870063b28814b7882758da2b2891280858eb4997568d2e56fb6d665855d8d2d2
+Description: yq-arm64-4.54.3
+
+Package: yt-dlp
+Architecture: amd64
+Version: 2026.10.26
+Maintainer: yt-dlp
+Filename: yt-dlp_amd64_2026.10.26.deb
+Size: 40496484
+MD5sum: c3966a19d3a95bf76c34810cdaf941af
+SHA1: 808c57fe71f355fd725811a624c7b217b000e7cc
+SHA256: 33d67f951a7564440252d9af7189ad043b462ac923baaa6d14391a461c016e4f
+SHA512: f11ba0501cd7f6e03bf8b6c948793611a25928184194b61cea443cbf48a2ece546029ad40a404619d924615bcafe940447c67de58a649b2f6e40d20bfceaab75
+Description: yt-dlp-amd64-2026.10.26
+
+Package: yt-dlp
+Architecture: arm64
+Version: 2026.10.26
+Maintainer: yt-dlp
+Filename: yt-dlp_arm64_2026.10.26.deb
+Size: 40496484
+MD5sum: 39c0e706f955d470311685900b249f53
+SHA1: 17684687e58501852504f33e9b4a99ed95bdff93
+SHA256: a44f1e543d49b4c94a43b30f42043ca115e2173dce6a05284fb47260c6f6cbf1
+SHA512: c8e3114c2c4cf573503fc947694bc820171c8e096a8e894240d000b81ff15a784aa25c2b3a7ed178d6494bab281365ec4285e87a04d95cee5994187dae8441a3
+Description: yt-dlp-arm64-2026.10.26
+
+Package: zellij
+Architecture: amd64
+Version: 0.46.0
+Maintainer: zellij
+Filename: zellij_amd64_0.46.0.deb
+Size: 28651038
+MD5sum: dfe71362683e182449abc561bcb17e11
+SHA1: 30449857c334663bb6deff6d728e98b81d56453a
+SHA256: 69b7d52f656c749daeba2872026915c5e0bf0097a60df50cd3f25e9bfc2777ba
+SHA512: 57157853b235e9978d551b41286f010159aecae53b49b0afa56a03f790b2fb007f25d9799a683e2635cbe68ec57759f86411f2fcefee5825cb12f46c0bc2df25
+Description: zellij-amd64-0.46.0
+
+Package: zellij
+Architecture: arm64
+Version: 0.46.0
+Maintainer: zellij
+Filename: zellij_arm64_0.46.0.deb
+Size: 28147076
+MD5sum: f4111b7d15fd86f0867c87ccdaa5a8e2
+SHA1: c1d45910b04a463d1d8e716f2bfc6b91453e282c
+SHA256: 0a98b77737d6a2cd0a6a6d493974481659569cf301aef302f77e229dd20cd709
+SHA512: 47a78ed0e685b3252a3ad3cbd9f744d75498972913d339a2038a3dd63b82228ec6187c59f86f03aa3d81be4130186be9b9c077ae5c4396d088b9a46090e84ce3
+Description: zellij-arm64-0.46.0
+
